@@ -84,6 +84,7 @@
         </div>
       </div>
       <div class="flex items-center gap-1.5 shrink-0">
+        <span id="sync-status" class="text-[10px] font-bold px-2 py-1 rounded-lg bg-amber-100 text-amber-800 border border-amber-200">Conectando...</span>
         <button id="btn-open-users" onclick="openUsersModal()" title="Gestionar usuarios" class="hidden bg-sky-100 hover:bg-sky-200 border border-sky-300 text-sky-800 text-[10px] font-bold px-2.5 py-2 rounded-xl transition flex items-center gap-1">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
           <span class="hidden sm:inline">Usuarios</span>
@@ -513,6 +514,69 @@
   <!-- TOAST -->
   <div id="toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-lg whitespace-nowrap"></div>
 
+  <!-- CONEXIÓN FIREBASE CLOUD FIRESTORE -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+    import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAialyDE16XysvtRnf1FyJiLl0Q3v9bO1o",
+      authDomain: "cochera-san-luis.firebaseapp.com",
+      projectId: "cochera-san-luis",
+      storageBucket: "cochera-san-luis.firebasestorage.app",
+      messagingSenderId: "345145325223",
+      appId: "1:345145325223:web:4fba425828f4f11bf28d82",
+      measurementId: "G-KHHVQJ5EF7"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    const stateRef = doc(db, "cochera_san_luis", "estado_actual");
+
+    function setSyncBadge(text, ok) {
+      const el = document.getElementById('sync-status');
+      if (!el) return;
+      el.textContent = text;
+      el.className = ok
+        ? 'text-[10px] font-bold px-2 py-1 rounded-lg bg-emerald-100 text-emerald-800 border border-emerald-200'
+        : 'text-[10px] font-bold px-2 py-1 rounded-lg bg-rose-100 text-rose-800 border border-rose-200';
+    }
+
+    // Guardar estado en la nube
+    window.saveStateToCloud = async function(data) {
+      try {
+        await setDoc(stateRef, {
+          stands: data.stands || {},
+          history: Array.isArray(data.history) ? data.history : [],
+          rates: data.rates || {},
+          users: Array.isArray(data.users) ? data.users : [],
+          updatedAt: Date.now()
+        });
+        setSyncBadge('En línea', true);
+      } catch (e) {
+        console.error("Error guardando en Firestore:", e);
+        setSyncBadge('Sin red', false);
+      }
+    };
+
+    // Escuchar cambios en tiempo real desde cualquier dispositivo
+    onSnapshot(stateRef, (snap) => {
+      if (snap.exists()) {
+        const cloudData = snap.data();
+        if (window.applyCloudState) {
+          window.applyCloudState(cloudData);
+        }
+      } else if (window.getLocalStateForCloud) {
+        // Primera vez: subir estado inicial a la nube
+        window.saveStateToCloud(window.getLocalStateForCloud());
+      }
+      setSyncBadge('En línea', true);
+    }, (err) => {
+      console.error("Error escuchando Firestore:", err);
+      setSyncBadge('Sin red', false);
+    });
+  </script>
+
   <script>
     const ZONES = ['A', 'B', 'C', 'D', 'E'];
     const PHOTO_LABELS = ['Frente', 'Atrás', 'Izq.', 'Der.'];
@@ -552,6 +616,36 @@
     let lastReceiptName = 'ticket_cochera_san_luis.png';
     let lastReceiptRecord = null;
 
+    window.getLocalStateForCloud = function() {
+      return state;
+    };
+
+    window.applyCloudState = function(parsed) {
+      if (!parsed) return;
+      state = {
+        stands: parsed.stands || {},
+        history: Array.isArray(parsed.history) ? parsed.history : [],
+        rates: { ...state.rates, ...(parsed.rates || {}) },
+        users: Array.isArray(parsed.users) && parsed.users.length > 0 ? parsed.users : state.users
+      };
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+      renderMap();
+      renderSearchResults();
+      if (!document.getElementById('view-history').classList.contains('hidden')) {
+        renderHistory();
+      }
+      if (!document.getElementById('view-settings').classList.contains('hidden')) {
+        loadRatesIntoForm();
+        renderUsersList();
+      }
+      if (currentUser) {
+        const updatedUser = state.users.find(u => u.username.toLowerCase() === currentUser.username.toLowerCase());
+        if (updatedUser) currentUser = updatedUser;
+      }
+    };
+
     function loadState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
@@ -571,7 +665,10 @@
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
       } catch (e) {
-        showToast('No se pudo guardar en el navegador');
+        showToast('No se pudo guardar localmente');
+      }
+      if (window.saveStateToCloud) {
+        window.saveStateToCloud(state);
       }
     }
 
@@ -712,6 +809,29 @@
       const qRaw = document.getElementById('quick-search').value.trim();
       const q = normalizeText(qRaw);
       const btnClear = document.getElementById('btn-clear-search');
+      const box = document.getElementById('search-results');
+      if (!btnClear || !box) return;
+
+      btnClear.classList.toggle('hidden', qRaw.length === 0);
+      if (!q) {
+        box.classList.add('hidden');
+        box.innerHTML = '';
+        return;
+      }
+
+      const matches = Object.entries(state.stands).filter(([id, r]) => {
+        return normalizeText(id).includes(q) ||
+          normalizeText(r.plate).includes(q) ||
+          normalizeText(r.name).includes(q) ||
+          normalizeText(r.phone).includes(q);
+      });
+
+      box.classList.remove('hidden');
+      if (matches.length === 0) {
+        box.innerHTML = `<div class="text-xs text-slate-500 text-center py-2">No se encontraron vehículos para "${qRaw}"</div>`;
+        return;
+      }
+
       box.innerHTML = matches.map(([id, r]) => {
         const isMonthly = r.plan === 'month';
         const btnCls = isMonthly
@@ -866,7 +986,7 @@
       canvas.width = 480;
       canvas.height = Math.round((video.videoHeight / video.videoWidth) * 480);
       canvas.getContext('2d').drawImage(video, 0, 0, canvas.width, canvas.height);
-      tempPhotos[activePhotoSlot] = canvas.toDataURL('image/jpeg', 0.65);
+      tempPhotos[activePhotoSlot] = canvas.toDataURL('image/jpeg', 0.55);
       closeLiveCamera();
       renderRentPhotos();
     }
@@ -886,7 +1006,6 @@
       const now = Date.now();
       const cost = calculateCost(r, now);
 
-      // Calcular tiempo exacto transcurrido en días y horas
       const diffMs = Math.max(0, now - r.entryTime);
       const totalMins = Math.floor(diffMs / (1000 * 60));
       const exactDays = Math.floor(totalMins / (60 * 24));
@@ -910,7 +1029,6 @@
       document.getElementById('detail-duration').textContent = `${elapsedText} • ${cost.days} ${cost.unitLabel} × S/ ${cost.unitRate.toFixed(2)}`;
       document.getElementById('detail-total').textContent = `S/ ${cost.total.toFixed(2)}`;
 
-      // Mostrar control de entradas/salidas si el stand es Por Mes
       const isMonthly = r.plan === 'month';
       const statusRow = document.getElementById('detail-monthly-status-row');
       const monthlyBox = document.getElementById('detail-monthly-box');
@@ -985,7 +1103,6 @@
         exitTime,
         days: cost.days,
         total: cost.total,
-        photos: rental.photos || [null, null, null, null],
         chargedBy: currentUser ? currentUser.username : 'Sistema'
       };
 
@@ -1006,16 +1123,13 @@
       canvas.width = 380;
       canvas.height = 510;
 
-      // Fondo blanco estilo ticket térmico
       ctx.fillStyle = '#ffffff';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-      // Borde exterior suave
       ctx.strokeStyle = '#cbd5e1';
       ctx.lineWidth = 2;
       ctx.strokeRect(10, 10, canvas.width - 20, canvas.height - 20);
 
-      // Logotipo "P" Cochera San Luis
       ctx.fillStyle = '#0284c7';
       ctx.beginPath();
       ctx.roundRect(canvas.width / 2 - 28, 28, 56, 56, 14);
@@ -1026,7 +1140,6 @@
       ctx.textAlign = 'center';
       ctx.fillText('P', canvas.width / 2, 68);
 
-      // Título
       ctx.fillStyle = '#0f172a';
       ctx.font = 'bold 21px Inter, sans-serif';
       ctx.fillText('COCHERA SAN LUIS', canvas.width / 2, 112);
@@ -1035,7 +1148,6 @@
       ctx.font = '11px Inter, sans-serif';
       ctx.fillText('TICKET DE ESTACIONAMIENTO', canvas.width / 2, 130);
 
-      // Línea punteada
       ctx.setLineDash([5, 4]);
       ctx.strokeStyle = '#94a3b8';
       ctx.beginPath();
@@ -1044,14 +1156,12 @@
       ctx.stroke();
       ctx.setLineDash([]);
 
-      // Placa destacada
       ctx.fillStyle = '#f1f5f9';
       ctx.fillRect(40, 156, canvas.width - 80, 44);
       ctx.fillStyle = '#0f172a';
       ctx.font = 'bold 28px Inter, sans-serif';
       ctx.fillText(rec.plate, canvas.width / 2, 188);
 
-      // Datos del ticket
       ctx.textAlign = 'left';
       ctx.font = '13px Inter, sans-serif';
       const rows = [
@@ -1074,7 +1184,6 @@
         y += 26;
       });
 
-      // Línea punteada
       ctx.setLineDash([5, 4]);
       ctx.strokeStyle = '#94a3b8';
       ctx.beginPath();
@@ -1083,7 +1192,6 @@
       ctx.stroke();
       ctx.setLineDash([]);
 
-      // Total
       ctx.fillStyle = '#059669';
       ctx.beginPath();
       ctx.roundRect(28, 418, canvas.width - 56, 48, 12);
@@ -1093,7 +1201,6 @@
       ctx.textAlign = 'center';
       ctx.fillText(`TOTAL: S/ ${Number(rec.total).toFixed(2)}`, canvas.width / 2, 450);
 
-      // Pie de ticket
       ctx.fillStyle = '#64748b';
       ctx.font = '11px Inter, sans-serif';
       ctx.fillText('¡Gracias por su preferencia!', canvas.width / 2, 486);
@@ -1113,7 +1220,6 @@
       const file = new File([lastReceiptBlob], lastReceiptName, { type: 'image/png' });
       const msg = `*COCHERA SAN LUIS*\nTicket: ${rec.plate}\nStand: ${rec.standId}\nIngreso: ${formatDateTime(rec.entryTime)}\nSalida: ${formatDateTime(rec.exitTime)}\nTotal: S/ ${Number(rec.total).toFixed(2)}`;
 
-      // En celulares compatibles abre el selector nativo para enviar la imagen directo a WhatsApp
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
         try {
           await navigator.share({ files: [file], title: 'Ticket Cochera San Luis', text: msg });
@@ -1121,7 +1227,6 @@
         } catch (e) {}
       }
 
-      // Respaldo: descarga la imagen y abre WhatsApp con el resumen listo
       downloadReceiptImage();
       const cleanPhone = String(rec.phone || '').replace(/\D/g, '');
       const waPhone = cleanPhone.length === 9 ? '51' + cleanPhone : cleanPhone;
