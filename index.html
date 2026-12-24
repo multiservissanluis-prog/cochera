@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cochera San Luis - Control de Estacionamiento</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
     body {
       font-family: 'Inter', sans-serif;
@@ -41,9 +41,29 @@
   <!-- PANTALLA DE LOGIN -->
   <div id="login-screen" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-100">
     <div class="glass-card w-full max-w-sm rounded-3xl p-6 space-y-5 shadow-xl border border-slate-200">
-      <div class="text-center space-y-2">
-        <div class="w-14 h-14 mx-auto rounded-2xl bg-sky-600 flex items-center justify-center font-extrabold text-white text-2xl shadow-md">P</div>
-        <h2 class="text-xl font-extrabold text-slate-900">Cochera San Luis</h2>
+      <div class="text-center space-y-1">
+        <p class="text-[11px] text-slate-400">Luis Lazo Leandro • <b class="text-slate-600">959038691</b></p>
+        <!-- Logotipo SAN LUIS - COCHERA -->
+        <svg viewBox="0 0 400 215" class="w-48 mx-auto h-auto" aria-label="San Luis Cochera">
+          <g transform="translate(200,28)">
+            <rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/>
+          </g>
+          <g transform="translate(176,52)">
+            <rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/>
+          </g>
+          <g transform="translate(224,52)">
+            <rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/>
+          </g>
+          <g transform="translate(200,76)">
+            <rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/>
+          </g>
+          <text x="194" y="154" text-anchor="end" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="66" fill="#000000">SAN</text>
+          <rect x="204" y="102" width="166" height="62" rx="12" fill="#9ca3af"/>
+          <rect x="202" y="98" width="166" height="62" rx="12" fill="#ff1111"/>
+          <text x="285" y="150" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="58" fill="#ffffff">LUIS</text>
+          <line x1="28" y1="174" x2="372" y2="174" stroke="#111111" stroke-width="3.5"/>
+          <text x="200" y="204" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="24" letter-spacing="4" fill="#000000">COCHERA</text>
+        </svg>
         <p class="text-xs text-slate-500">Ingresa con tu usuario para continuar</p>
       </div>
 
@@ -69,18 +89,28 @@
           Iniciar Sesión →
         </button>
       </form>
-      <p class="text-[11px] text-center text-slate-400">Admin por defecto: <b class="text-slate-600">admin</b> / <b class="text-slate-600">1234</b></p>
     </div>
   </div>
 
   <!-- ENCABEZADO -->
   <header class="sticky top-0 z-30 bg-white border-b border-slate-200 shadow-sm">
-    <div class="max-w-3xl mx-auto px-3 py-2.5 flex items-center justify-between gap-2">
-      <div class="flex items-center gap-2.5 min-w-0">
-        <div class="w-9 h-9 rounded-xl bg-sky-600 flex items-center justify-center font-extrabold text-white text-lg shrink-0 shadow-sm">P</div>
+    <div class="max-w-3xl mx-auto px-3 py-2 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <!-- Mini logotipo SAN LUIS - COCHERA -->
+        <svg viewBox="0 0 400 215" class="h-9 w-auto shrink-0" aria-label="San Luis Cochera">
+          <g transform="translate(200,28)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+          <g transform="translate(176,52)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+          <g transform="translate(224,52)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+          <g transform="translate(200,76)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+          <text x="194" y="154" text-anchor="end" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="66" fill="#000000">SAN</text>
+          <rect x="204" y="102" width="166" height="62" rx="12" fill="#9ca3af"/>
+          <rect x="202" y="98" width="166" height="62" rx="12" fill="#ff1111"/>
+          <text x="285" y="150" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="58" fill="#ffffff">LUIS</text>
+          <line x1="28" y1="174" x2="372" y2="174" stroke="#111111" stroke-width="3.5"/>
+          <text x="200" y="204" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="24" letter-spacing="4" fill="#000000">COCHERA</text>
+        </svg>
         <div class="min-w-0">
-          <h1 class="text-sm sm:text-base font-bold leading-tight truncate text-slate-900">Cochera San Luis</h1>
-          <p class="text-[11px] text-sky-700 font-medium" id="header-clock">Cargando...</p>
+          <p class="text-[11px] text-sky-700 font-semibold leading-tight" id="header-clock">Cargando...</p>
         </div>
       </div>
       <div class="flex items-center gap-1.5 shrink-0">
@@ -101,7 +131,6 @@
 
     <!-- VISTA: PLANO DE 50 STANDS -->
     <section id="view-map" class="space-y-3">
-      <!-- Resumen rápido -->
       <div class="grid grid-cols-3 gap-2">
         <div class="glass-card rounded-2xl p-2.5 text-center border-emerald-200 bg-emerald-50">
           <p class="text-[11px] font-semibold text-emerald-700">Libres</p>
@@ -117,7 +146,6 @@
         </div>
       </div>
 
-      <!-- Buscador rápido -->
       <div class="glass-card rounded-2xl p-2">
         <div class="flex items-center gap-1.5 bg-slate-50 border border-slate-300 rounded-xl pl-3 pr-1.5 py-1.5">
           <svg class="w-4 h-4 text-sky-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
@@ -133,7 +161,6 @@
         <div id="search-results" class="hidden mt-2 space-y-1.5 max-h-56 overflow-y-auto"></div>
       </div>
 
-      <!-- Plano interactivo -->
       <div id="zones-container" class="space-y-3"></div>
     </section>
 
@@ -143,16 +170,18 @@
         <div class="flex items-center justify-between gap-2">
           <div>
             <h2 class="text-base font-bold text-slate-900">Caja e Historial</h2>
-            <p class="text-xs text-slate-500">Filtra por un día o entre fechas.</p>
+            <p class="text-xs text-slate-500">Filtra por fechas o usuario, registra egresos y liquida el mes.</p>
           </div>
-          <button onclick="exportHistoryCSV()" class="bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs px-3 py-2 rounded-xl transition shrink-0">
-            Exportar CSV
-          </button>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="openExpenseModal()" class="bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs px-3 py-2 rounded-xl transition">+ Egreso</button>
+            <button onclick="exportHistoryCSV()" class="bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs px-3 py-2 rounded-xl transition">CSV</button>
+          </div>
         </div>
 
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 items-end">
+        <!-- Filtros ordenados -->
+        <div class="grid grid-cols-2 gap-2">
           <div>
-            <label class="block text-[10px] font-bold text-slate-700 mb-1">Desde (o día)</label>
+            <label class="block text-[10px] font-bold text-slate-700 mb-1">Desde</label>
             <input id="filter-date-from" type="date" onchange="renderHistory()"
               class="w-full bg-white text-slate-900 border border-slate-300 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-sky-600" />
           </div>
@@ -161,17 +190,54 @@
             <input id="filter-date-to" type="date" onchange="renderHistory()"
               class="w-full bg-white text-slate-900 border border-slate-300 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-sky-600" />
           </div>
-          <button onclick="setHistoryToday()" class="bg-sky-100 hover:bg-sky-200 border border-sky-300 text-sky-800 font-bold text-xs py-2 rounded-xl">Hoy</button>
-          <button onclick="clearHistoryFilter()" class="bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-700 font-bold text-xs py-2 rounded-xl">Ver todos</button>
+        </div>
+        <div class="grid grid-cols-12 gap-2 items-end">
+          <div class="col-span-6">
+            <label class="block text-[10px] font-bold text-slate-700 mb-1">Usuario</label>
+            <select id="filter-user" onchange="renderHistory()"
+              class="w-full bg-white text-slate-900 border border-slate-300 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-sky-600">
+              <option value="">Todos</option>
+            </select>
+          </div>
+          <button onclick="setHistoryToday()" class="col-span-3 bg-sky-100 hover:bg-sky-200 border border-sky-300 text-sky-800 font-bold text-xs py-2 rounded-xl">Hoy</button>
+          <button onclick="clearHistoryFilter()" class="col-span-3 bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-700 font-bold text-xs py-2 rounded-xl">Todos</button>
         </div>
 
-        <div class="flex items-center justify-between bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5">
-          <span class="text-xs text-slate-600 font-semibold" id="history-count">0 registros</span>
-          <span class="text-base font-extrabold text-sky-700" id="history-total">S/ 0.00</span>
+        <!-- Resumen Financiero -->
+        <div class="grid grid-cols-3 gap-2">
+          <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-2 text-center">
+            <p class="text-[10px] font-bold text-emerald-700">Ingresos</p>
+            <p class="text-sm font-extrabold text-emerald-800" id="history-ingresos">S/ 0.00</p>
+          </div>
+          <div class="bg-rose-50 border border-rose-200 rounded-xl p-2 text-center">
+            <p class="text-[10px] font-bold text-rose-700">Egresos</p>
+            <p class="text-sm font-extrabold text-rose-800" id="history-egresos">S/ 0.00</p>
+          </div>
+          <div class="bg-sky-50 border border-sky-200 rounded-xl p-2 text-center">
+            <p class="text-[10px] font-bold text-sky-700">Saldo Neto</p>
+            <p class="text-sm font-extrabold text-sky-800" id="history-neto">S/ 0.00</p>
+          </div>
+        </div>
+
+        <!-- Barra de Liquidación -->
+        <div class="flex items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-xl px-3 py-2">
+          <span class="text-[11px] font-semibold text-slate-600" id="history-count">0 registros</span>
+          <button onclick="openLiquidationModal()" class="bg-slate-900 hover:bg-slate-800 text-white font-bold text-[11px] px-3 py-1.5 rounded-lg transition">
+            Entregar / Liquidar Mes
+          </button>
+        </div>
+
+        <!-- Sub-pestañas Ingresos / Egresos / Liquidaciones -->
+        <div class="grid grid-cols-3 gap-1.5 bg-slate-100 p-1 rounded-xl">
+          <button onclick="switchHistorySubtab('ingresos')" id="subtab-ingresos" class="py-1.5 text-xs font-bold rounded-lg bg-white text-sky-700 shadow-sm">Ingresos</button>
+          <button onclick="switchHistorySubtab('egresos')" id="subtab-egresos" class="py-1.5 text-xs font-semibold rounded-lg text-slate-600">Egresos</button>
+          <button onclick="switchHistorySubtab('liquidaciones')" id="subtab-liquidaciones" class="py-1.5 text-xs font-semibold rounded-lg text-slate-600">Liquidados</button>
         </div>
       </div>
 
       <div id="history-list" class="space-y-2"></div>
+      <div id="expenses-list" class="hidden space-y-2"></div>
+      <div id="liquidations-list" class="hidden space-y-2"></div>
     </section>
 
     <!-- VISTA: TARIFAS Y USUARIOS -->
@@ -191,79 +257,31 @@
 
         <div class="space-y-2">
           <div class="grid grid-cols-12 items-center gap-1.5 bg-slate-50 border border-slate-200 rounded-xl px-2 py-2.5">
-            <div class="col-span-3 flex items-center gap-1">
-              <span class="text-base">🏍️</span>
-              <span class="text-[11px] font-bold text-slate-900 truncate">Moto</span>
-            </div>
-            <div class="col-span-3">
-              <input id="rate-hour-moto" type="number" step="0.5" min="0"
-                class="w-full bg-white text-amber-800 text-right font-bold border border-amber-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-amber-600" />
-            </div>
-            <div class="col-span-3">
-              <input id="rate-day-moto" type="number" step="0.5" min="0"
-                class="w-full bg-white text-slate-900 text-right font-bold border border-slate-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
-            </div>
-            <div class="col-span-3">
-              <input id="rate-month-moto" type="number" step="1" min="0"
-                class="w-full bg-white text-sky-800 text-right font-bold border border-sky-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
-            </div>
+            <div class="col-span-3 flex items-center gap-1"><span class="text-base">🏍️</span><span class="text-[11px] font-bold truncate">Moto</span></div>
+            <div class="col-span-3"><input id="rate-hour-moto" type="number" step="0.5" min="0" class="w-full bg-white text-amber-800 text-right font-bold border border-amber-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
+            <div class="col-span-3"><input id="rate-day-moto" type="number" step="0.5" min="0" class="w-full bg-white text-slate-900 text-right font-bold border border-slate-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
+            <div class="col-span-3"><input id="rate-month-moto" type="number" step="1" min="0" class="w-full bg-white text-sky-800 text-right font-bold border border-sky-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
           </div>
 
           <div class="grid grid-cols-12 items-center gap-1.5 bg-slate-50 border border-slate-200 rounded-xl px-2 py-2.5">
-            <div class="col-span-3 flex items-center gap-1">
-              <span class="text-base">🛺</span>
-              <span class="text-[11px] font-bold text-slate-900 truncate">Triciclo</span>
-            </div>
-            <div class="col-span-3">
-              <input id="rate-hour-triciclo" type="number" step="0.5" min="0"
-                class="w-full bg-white text-amber-800 text-right font-bold border border-amber-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-amber-600" />
-            </div>
-            <div class="col-span-3">
-              <input id="rate-day-triciclo" type="number" step="0.5" min="0"
-                class="w-full bg-white text-slate-900 text-right font-bold border border-slate-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
-            </div>
-            <div class="col-span-3">
-              <input id="rate-month-triciclo" type="number" step="1" min="0"
-                class="w-full bg-white text-sky-800 text-right font-bold border border-sky-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
-            </div>
+            <div class="col-span-3 flex items-center gap-1"><span class="text-base">🛺</span><span class="text-[11px] font-bold truncate">Triciclo</span></div>
+            <div class="col-span-3"><input id="rate-hour-triciclo" type="number" step="0.5" min="0" class="w-full bg-white text-amber-800 text-right font-bold border border-amber-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
+            <div class="col-span-3"><input id="rate-day-triciclo" type="number" step="0.5" min="0" class="w-full bg-white text-slate-900 text-right font-bold border border-slate-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
+            <div class="col-span-3"><input id="rate-month-triciclo" type="number" step="1" min="0" class="w-full bg-white text-sky-800 text-right font-bold border border-sky-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
           </div>
 
           <div class="grid grid-cols-12 items-center gap-1.5 bg-slate-50 border border-slate-200 rounded-xl px-2 py-2.5">
-            <div class="col-span-3 flex items-center gap-1">
-              <span class="text-base">🚙</span>
-              <span class="text-[11px] font-bold text-slate-900 truncate">Camion.</span>
-            </div>
-            <div class="col-span-3">
-              <input id="rate-hour-camioneta" type="number" step="0.5" min="0"
-                class="w-full bg-white text-amber-800 text-right font-bold border border-amber-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-amber-600" />
-            </div>
-            <div class="col-span-3">
-              <input id="rate-day-camioneta" type="number" step="0.5" min="0"
-                class="w-full bg-white text-slate-900 text-right font-bold border border-slate-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
-            </div>
-            <div class="col-span-3">
-              <input id="rate-month-camioneta" type="number" step="1" min="0"
-                class="w-full bg-white text-sky-800 text-right font-bold border border-sky-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
-            </div>
+            <div class="col-span-3 flex items-center gap-1"><span class="text-base">🚙</span><span class="text-[11px] font-bold truncate">Camion.</span></div>
+            <div class="col-span-3"><input id="rate-hour-camioneta" type="number" step="0.5" min="0" class="w-full bg-white text-amber-800 text-right font-bold border border-amber-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
+            <div class="col-span-3"><input id="rate-day-camioneta" type="number" step="0.5" min="0" class="w-full bg-white text-slate-900 text-right font-bold border border-slate-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
+            <div class="col-span-3"><input id="rate-month-camioneta" type="number" step="1" min="0" class="w-full bg-white text-sky-800 text-right font-bold border border-sky-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
           </div>
 
           <div class="grid grid-cols-12 items-center gap-1.5 bg-slate-50 border border-slate-200 rounded-xl px-2 py-2.5">
-            <div class="col-span-3 flex items-center gap-1">
-              <span class="text-base">🚗</span>
-              <span class="text-[11px] font-bold text-slate-900 truncate">Auto</span>
-            </div>
-            <div class="col-span-3">
-              <input id="rate-hour-auto" type="number" step="0.5" min="0"
-                class="w-full bg-white text-amber-800 text-right font-bold border border-amber-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-amber-600" />
-            </div>
-            <div class="col-span-3">
-              <input id="rate-day-auto" type="number" step="0.5" min="0"
-                class="w-full bg-white text-slate-900 text-right font-bold border border-slate-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
-            </div>
-            <div class="col-span-3">
-              <input id="rate-month-auto" type="number" step="1" min="0"
-                class="w-full bg-white text-sky-800 text-right font-bold border border-sky-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
-            </div>
+            <div class="col-span-3 flex items-center gap-1"><span class="text-base">🚗</span><span class="text-[11px] font-bold truncate">Auto</span></div>
+            <div class="col-span-3"><input id="rate-hour-auto" type="number" step="0.5" min="0" class="w-full bg-white text-amber-800 text-right font-bold border border-amber-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
+            <div class="col-span-3"><input id="rate-day-auto" type="number" step="0.5" min="0" class="w-full bg-white text-slate-900 text-right font-bold border border-slate-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
+            <div class="col-span-3"><input id="rate-month-auto" type="number" step="1" min="0" class="w-full bg-white text-sky-800 text-right font-bold border border-sky-300 rounded-lg px-1.5 py-1.5 text-xs" /></div>
           </div>
         </div>
 
@@ -272,7 +290,6 @@
         </button>
       </div>
 
-      <!-- GESTIÓN DE USUARIOS (SOLO ADMIN) -->
       <div id="users-management-card" class="hidden glass-card rounded-2xl p-4 space-y-3">
         <div class="flex items-center justify-between gap-2">
           <div>
@@ -284,15 +301,15 @@
 
         <form id="add-user-form" class="grid grid-cols-1 sm:grid-cols-3 gap-2 bg-slate-50 border border-slate-200 rounded-xl p-3" autocomplete="off">
           <input id="new-user-name" type="text" required placeholder="Usuario (ej. juan)" autocapitalize="none"
-            class="bg-white text-slate-900 placeholder-slate-400 border border-slate-300 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-sky-600" />
+            class="bg-white text-slate-900 border border-slate-300 rounded-xl px-3 py-2 text-xs" />
           <input id="new-user-pass" type="text" required placeholder="Contraseña"
-            class="bg-white text-slate-900 placeholder-slate-400 border border-slate-300 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-sky-600" />
+            class="bg-white text-slate-900 border border-slate-300 rounded-xl px-3 py-2 text-xs" />
           <div class="flex gap-1.5">
-            <select id="new-user-role" class="flex-1 bg-white text-slate-900 border border-slate-300 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-sky-600">
+            <select id="new-user-role" class="flex-1 bg-white text-slate-900 border border-slate-300 rounded-xl px-2.5 py-2 text-xs">
               <option value="Operador">Operador</option>
               <option value="Admin">Admin</option>
             </select>
-            <button type="submit" class="bg-sky-600 hover:bg-sky-700 active:scale-95 text-white font-extrabold text-xs px-3.5 rounded-xl transition">Agregar</button>
+            <button type="submit" class="bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs px-3.5 rounded-xl">Agregar</button>
           </div>
         </form>
 
@@ -319,13 +336,27 @@
     </div>
   </nav>
 
-  <!-- MODAL: REGISTRAR / EDITAR STAND (COMPACTO ARRIBA) -->
+  <!-- MODAL: REGISTRAR / EDITAR STAND -->
   <div id="modal-rent" class="hidden fixed inset-0 z-40 bg-slate-900/45 backdrop-blur-sm flex items-start justify-center p-2 pt-3 overflow-y-auto">
     <div class="glass-card w-full max-w-md rounded-2xl p-3 space-y-2 border border-slate-200 shadow-2xl">
       <div class="flex items-center justify-between">
-        <div>
-          <span class="text-[10px] font-bold text-sky-700" id="rent-stand-label">Stand A1</span>
-          <h3 class="text-sm font-extrabold text-slate-900" id="rent-modal-title">Registrar Ingreso</h3>
+        <div class="flex items-center gap-2">
+          <svg viewBox="0 0 400 215" class="h-8 w-auto shrink-0" aria-label="San Luis Cochera">
+            <g transform="translate(200,28)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(176,52)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(224,52)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(200,76)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <text x="194" y="154" text-anchor="end" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="66" fill="#000000">SAN</text>
+            <rect x="204" y="102" width="166" height="62" rx="12" fill="#9ca3af"/>
+            <rect x="202" y="98" width="166" height="62" rx="12" fill="#ff1111"/>
+            <text x="285" y="150" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="58" fill="#ffffff">LUIS</text>
+            <line x1="28" y1="174" x2="372" y2="174" stroke="#111111" stroke-width="3.5"/>
+            <text x="200" y="204" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="24" letter-spacing="4" fill="#000000">COCHERA</text>
+          </svg>
+          <div>
+            <span class="text-[10px] font-bold text-sky-700" id="rent-stand-label">Stand A1</span>
+            <h3 class="text-sm font-extrabold text-slate-900" id="rent-modal-title">Registrar Ingreso</h3>
+          </div>
         </div>
         <button type="button" onclick="closeModal('modal-rent')" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">✕</button>
       </div>
@@ -335,32 +366,32 @@
           <div>
             <label class="block text-[10px] font-bold text-slate-700 mb-0.5">Placa *</label>
             <input id="rent-plate" type="text" required placeholder="ABC-123"
-              class="w-full bg-white text-slate-900 font-extrabold uppercase border border-slate-300 rounded-lg px-2 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
+              class="w-full bg-white text-slate-900 font-extrabold uppercase border border-slate-300 rounded-lg px-2 py-1.5 text-xs" />
           </div>
           <div>
             <label class="block text-[10px] font-bold text-slate-700 mb-0.5">Teléfono</label>
             <input id="rent-phone" type="tel" placeholder="999 888 777"
-              class="w-full bg-white text-slate-900 border border-slate-300 rounded-lg px-2 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
+              class="w-full bg-white text-slate-900 border border-slate-300 rounded-lg px-2 py-1.5 text-xs" />
           </div>
         </div>
 
         <div>
           <label class="block text-[10px] font-bold text-slate-700 mb-0.5">Cliente / Referencia</label>
           <input id="rent-name" type="text" placeholder="Nombre del cliente"
-            class="w-full bg-white text-slate-900 border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
+            class="w-full bg-white text-slate-900 border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs" />
         </div>
 
         <div>
           <label class="block text-[10px] font-bold text-slate-700 mb-0.5">Fecha y hora de ingreso</label>
-          <input id="rent-entry-time" type="datetime-local" required
-            class="w-full bg-white text-slate-900 border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs focus:outline-none focus:border-sky-600" />
+          <input id="rent-entry-time" type="datetime-local" required onchange="updateRentExpiryPreview()"
+            class="w-full bg-white text-slate-900 border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs" />
         </div>
 
         <div class="grid grid-cols-3 gap-1.5">
           <div>
             <label class="block text-[10px] font-bold text-slate-700 mb-0.5">Vehículo</label>
             <select id="rent-vehicle" onchange="updateRentRatePreview()"
-              class="w-full bg-white text-slate-900 border border-slate-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-sky-600">
+              class="w-full bg-white text-slate-900 border border-slate-300 rounded-lg px-1.5 py-1.5 text-xs">
               <option value="Auto">🚗 Auto</option>
               <option value="Camioneta/SUV">🚙 Camioneta</option>
               <option value="Motocicleta">🏍️ Moto</option>
@@ -370,7 +401,7 @@
           <div>
             <label class="block text-[10px] font-bold text-sky-700 mb-0.5">Modalidad</label>
             <select id="rent-plan" onchange="updateRentRatePreview()"
-              class="w-full bg-sky-50 text-sky-900 font-bold border border-sky-300 rounded-lg px-1.5 py-1.5 text-xs focus:outline-none focus:border-sky-600">
+              class="w-full bg-sky-50 text-sky-900 font-bold border border-sky-300 rounded-lg px-1.5 py-1.5 text-xs">
               <option value="hour">Por Hora</option>
               <option value="day">Por Día</option>
               <option value="month">Por Mes</option>
@@ -379,11 +410,12 @@
           <div>
             <label class="block text-[10px] font-bold text-emerald-700 mb-0.5">Tarifa (S/)</label>
             <input id="rent-custom-rate" type="number" step="0.5" min="0" required
-              class="w-full bg-emerald-50 text-emerald-800 font-extrabold border border-emerald-400 rounded-lg px-2 py-1.5 text-xs focus:outline-none focus:border-emerald-600" />
+              class="w-full bg-emerald-50 text-emerald-800 font-extrabold border border-emerald-400 rounded-lg px-2 py-1.5 text-xs" />
           </div>
         </div>
 
-        <!-- Fotos 4 lados -->
+        <p id="rent-expiry-preview" class="hidden text-[11px] font-bold text-sky-800 bg-sky-50 border border-sky-200 rounded-lg px-2.5 py-1.5"></p>
+
         <div>
           <p class="text-[10px] font-bold text-slate-700 mb-1">Fotos de ingreso (cámara)</p>
           <div class="grid grid-cols-4 gap-1.5" id="rent-photos-grid"></div>
@@ -397,13 +429,30 @@
     </div>
   </div>
 
-  <!-- MODAL: DETALLE Y COBRO (UN POQUITO MÁS GRANDE) -->
+  <!-- MODAL: DETALLE Y COBRO -->
   <div id="modal-detail" class="hidden fixed inset-0 z-40 bg-slate-900/45 backdrop-blur-sm flex items-start justify-center p-2 pt-3 overflow-y-auto">
     <div class="glass-card w-full max-w-md rounded-2xl p-4 space-y-3 border border-slate-200 shadow-2xl">
       <div class="flex items-center justify-between">
-        <div>
-          <span class="text-xs font-bold text-sky-700" id="detail-stand">Stand A1</span>
-          <h3 class="text-xl font-extrabold text-slate-900 tracking-wide" id="detail-plate">ABC-123</h3>
+        <div class="flex items-center gap-2.5">
+          <svg viewBox="0 0 400 215" class="h-10 w-auto shrink-0" aria-label="San Luis Cochera">
+            <g transform="translate(200,28)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(176,52)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(224,52)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(200,76)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <text x="194" y="154" text-anchor="end" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="66" fill="#000000">SAN</text>
+            <rect x="204" y="102" width="166" height="62" rx="12" fill="#9ca3af"/>
+            <rect x="202" y="98" width="166" height="62" rx="12" fill="#ff1111"/>
+            <text x="285" y="150" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="58" fill="#ffffff">LUIS</text>
+            <line x1="28" y1="174" x2="372" y2="174" stroke="#111111" stroke-width="3.5"/>
+            <text x="200" y="204" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="24" letter-spacing="4" fill="#000000">COCHERA</text>
+          </svg>
+          <div>
+            <span class="text-xs font-bold text-sky-700" id="detail-stand">Stand A1</span>
+            <div class="mt-0.5 inline-flex items-center gap-1.5 bg-slate-100 border border-slate-300 rounded-lg px-2 py-0.5 shadow-sm">
+              <span class="text-[9px] font-bold text-slate-500 uppercase tracking-wider">Placa</span>
+              <h3 class="text-lg font-extrabold text-slate-900 tracking-wide leading-tight" id="detail-plate">ABC-123</h3>
+            </div>
+          </div>
         </div>
         <button onclick="closeModal('modal-detail')" class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-bold">✕</button>
       </div>
@@ -413,29 +462,49 @@
         <div class="flex justify-between"><span class="text-slate-500">Vehículo:</span><span class="font-bold text-slate-900" id="detail-vehicle">-</span></div>
         <div class="flex justify-between"><span class="text-slate-500">Ingreso:</span><span class="font-semibold text-slate-800" id="detail-entry">-</span></div>
         <div class="flex justify-between"><span class="text-slate-500">Teléfono:</span><span class="font-semibold text-slate-800" id="detail-phone">-</span></div>
-        <div id="detail-monthly-status-row" class="hidden flex justify-between pt-1 border-t border-slate-200">
+        <div id="detail-expiry-row" class="hidden flex justify-between pt-1 border-t border-slate-200">
+          <span class="text-slate-500">Vence el mes:</span>
+          <span class="font-extrabold text-sky-700" id="detail-expiry">-</span>
+        </div>
+        <div id="detail-monthly-status-row" class="hidden flex justify-between">
           <span class="text-slate-500">Estado Mensual:</span>
           <span class="font-extrabold text-sky-700" id="detail-monthly-status">Adentro</span>
         </div>
       </div>
 
-      <!-- Control de entradas y salidas para abonados Por Mes -->
       <div id="detail-monthly-box" class="hidden bg-sky-50 border border-sky-200 rounded-xl p-2.5 space-y-2">
         <div class="flex items-center justify-between gap-2">
           <span class="text-[11px] font-bold text-sky-800">Control Entradas / Salidas</span>
-          <button type="button" id="btn-toggle-monthly" onclick="toggleMonthlyPresence()" class="bg-sky-600 hover:bg-sky-700 active:scale-95 text-white font-bold text-[11px] px-3 py-1.5 rounded-lg transition">
+          <button type="button" id="btn-toggle-monthly" onclick="toggleMonthlyPresence()" class="bg-sky-600 hover:bg-sky-700 text-white font-bold text-[11px] px-3 py-1.5 rounded-lg">
             Registrar Salida
           </button>
         </div>
-        <div id="detail-monthly-logs" class="max-h-24 overflow-y-auto space-y-1 text-[10px] text-slate-700"></div>
+        <div id="detail-monthly-logs" class="max-h-28 overflow-y-auto space-y-1 text-[10px] text-slate-700"></div>
       </div>
 
-      <div class="bg-emerald-50 border border-emerald-300 rounded-xl p-3 flex items-center justify-between">
-        <div>
-          <p class="text-[11px] font-bold text-emerald-800">Total a Cobrar</p>
-          <p class="text-[10px] text-emerald-700" id="detail-duration">1 día</p>
+      <!-- Desglose de días + horas extra y total editable -->
+      <div class="bg-emerald-50 border border-emerald-300 rounded-xl p-3 space-y-2">
+        <div class="space-y-1 text-xs text-emerald-900">
+          <div class="flex justify-between">
+            <span id="detail-base-label">0 día(s)</span>
+            <span class="font-bold" id="detail-base-amount">S/ 0.00</span>
+          </div>
+          <div id="detail-extra-row" class="hidden flex justify-between text-amber-800">
+            <span id="detail-extra-label">+ 0 hora(s) extra</span>
+            <span class="font-bold" id="detail-extra-amount">S/ 0.00</span>
+          </div>
         </div>
-        <p class="text-2xl font-extrabold text-emerald-700" id="detail-total">S/ 0.00</p>
+        <div class="border-t border-emerald-300 pt-2 flex items-center justify-between gap-2">
+          <div>
+            <p class="text-[11px] font-bold text-emerald-800">Total a Cobrar (editable)</p>
+            <p class="text-[10px] text-emerald-700" id="detail-duration">1 día</p>
+          </div>
+          <div class="flex items-center gap-1 bg-white border border-emerald-400 rounded-xl px-2.5 py-1.5 shadow-sm">
+            <span class="text-sm font-extrabold text-emerald-700">S/</span>
+            <input id="detail-total-input" type="number" step="0.5" min="0"
+              class="w-20 text-right text-lg font-extrabold text-emerald-800 bg-transparent focus:outline-none" />
+          </div>
+        </div>
       </div>
 
       <div class="grid grid-cols-4 gap-1.5" id="detail-photos-grid"></div>
@@ -447,23 +516,136 @@
     </div>
   </div>
 
-  <!-- MODAL: COMPROBANTE EN IMAGEN PNG (COMPACTO ARRIBA) -->
+  <!-- MODAL: REGISTRAR EGRESO -->
+  <div id="modal-expense" class="hidden fixed inset-0 z-50 bg-slate-900/45 backdrop-blur-sm flex items-start justify-center p-2 pt-8 overflow-y-auto">
+    <div class="glass-card w-full max-w-sm rounded-2xl p-4 space-y-3 border border-slate-200 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <svg viewBox="0 0 400 215" class="h-8 w-auto shrink-0" aria-label="San Luis Cochera">
+            <g transform="translate(200,28)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(176,52)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(224,52)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(200,76)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <text x="194" y="154" text-anchor="end" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="66" fill="#000000">SAN</text>
+            <rect x="204" y="102" width="166" height="62" rx="12" fill="#9ca3af"/>
+            <rect x="202" y="98" width="166" height="62" rx="12" fill="#ff1111"/>
+            <text x="285" y="150" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="58" fill="#ffffff">LUIS</text>
+            <line x1="28" y1="174" x2="372" y2="174" stroke="#111111" stroke-width="3.5"/>
+            <text x="200" y="204" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="24" letter-spacing="4" fill="#000000">COCHERA</text>
+          </svg>
+          <h3 class="text-sm font-extrabold text-slate-900">Registrar Egreso</h3>
+        </div>
+        <button type="button" onclick="closeModal('modal-expense')" class="w-7 h-7 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">✕</button>
+      </div>
+      <form id="expense-form" class="space-y-2.5" autocomplete="off">
+        <div class="relative">
+          <label class="block text-[10px] font-bold text-slate-700 mb-1">Entregado a (Nombre / Beneficiario)</label>
+          <input id="expense-person" type="text" required placeholder="Ej. Marlene Lazo"
+            oninput="renderNameSuggestions('expense-person', 'expense-person-dropdown')"
+            onfocus="renderNameSuggestions('expense-person', 'expense-person-dropdown')"
+            onblur="setTimeout(()=>document.getElementById('expense-person-dropdown').classList.add('hidden'),180)"
+            class="w-full bg-white text-slate-900 border border-slate-300 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-rose-600" />
+          <div id="expense-person-dropdown" class="hidden absolute z-50 left-0 right-0 mt-1 bg-slate-900 text-white rounded-xl shadow-xl border border-slate-700 max-h-40 overflow-y-auto"></div>
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold text-slate-700 mb-1">Concepto / Detalle</label>
+          <input id="expense-desc" type="text" required placeholder="Ej. Pago de luz, limpieza..."
+            class="w-full bg-white text-slate-900 border border-slate-300 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-rose-600" />
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold text-slate-700 mb-1">Monto (S/)</label>
+          <input id="expense-amount" type="number" step="0.5" min="0.5" required placeholder="0.00"
+            class="w-full bg-white text-rose-700 font-extrabold border border-rose-300 rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-rose-600" />
+        </div>
+        <div class="flex gap-2 pt-1">
+          <button type="button" onclick="closeModal('modal-expense')" class="w-1/3 bg-slate-100 text-slate-700 font-bold text-xs py-2.5 rounded-xl">Cancelar</button>
+          <button type="submit" class="w-2/3 bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-xs py-2.5 rounded-xl">Guardar Egreso</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: LIQUIDAR / ENTREGAR DINERO DEL MES -->
+  <div id="modal-liquidation" class="hidden fixed inset-0 z-50 bg-slate-900/45 backdrop-blur-sm flex items-start justify-center p-2 pt-8 overflow-y-auto">
+    <div class="glass-card w-full max-w-sm rounded-2xl p-4 space-y-3 border border-slate-200 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <svg viewBox="0 0 400 215" class="h-8 w-auto shrink-0" aria-label="San Luis Cochera">
+            <g transform="translate(200,28)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(176,52)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(224,52)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <g transform="translate(200,76)"><rect x="-14" y="-14" width="28" height="28" rx="3" fill="#ff1111" stroke="#c80000" stroke-width="2" transform="rotate(45)"/></g>
+            <text x="194" y="154" text-anchor="end" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="66" fill="#000000">SAN</text>
+            <rect x="204" y="102" width="166" height="62" rx="12" fill="#9ca3af"/>
+            <rect x="202" y="98" width="166" height="62" rx="12" fill="#ff1111"/>
+            <text x="285" y="150" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="58" fill="#ffffff">LUIS</text>
+            <line x1="28" y1="174" x2="372" y2="174" stroke="#111111" stroke-width="3.5"/>
+            <text x="200" y="204" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="24" letter-spacing="4" fill="#000000">COCHERA</text>
+          </svg>
+          <h3 class="text-sm font-extrabold text-slate-900">Entregar / Liquidar Mes</h3>
+        </div>
+        <button type="button" onclick="closeModal('modal-liquidation')" class="w-7 h-7 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">✕</button>
+      </div>
+      <form id="liquidation-form" class="space-y-2.5" autocomplete="off">
+        <div class="bg-sky-50 border border-sky-200 rounded-xl p-2.5 text-xs flex justify-between">
+          <span class="text-sky-800 font-semibold">Periodo:</span>
+          <span class="font-extrabold text-sky-900" id="liq-period-label">-</span>
+        </div>
+        <div class="relative">
+          <label class="block text-[10px] font-bold text-slate-700 mb-1">Entregado a (Persona que recibe)</label>
+          <input id="liq-person" type="text" required placeholder="Ej. Marlene Lazo"
+            oninput="renderNameSuggestions('liq-person', 'liq-person-dropdown')"
+            onfocus="renderNameSuggestions('liq-person', 'liq-person-dropdown')"
+            onblur="setTimeout(()=>document.getElementById('liq-person-dropdown').classList.add('hidden'),180)"
+            class="w-full bg-white text-slate-900 border border-slate-300 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-sky-600" />
+          <div id="liq-person-dropdown" class="hidden absolute z-50 left-0 right-0 mt-1 bg-slate-900 text-white rounded-xl shadow-xl border border-slate-700 max-h-40 overflow-y-auto"></div>
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold text-slate-700 mb-1">Monto a entregar (S/)</label>
+          <input id="liq-amount" type="number" step="0.5" min="0" required
+            class="w-full bg-white text-emerald-700 font-extrabold border border-emerald-300 rounded-xl px-3 py-2 text-sm" />
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold text-slate-700 mb-1">Observación (opcional)</label>
+          <input id="liq-note" type="text" placeholder="Ej. Cuadre completo de caja"
+            class="w-full bg-white text-slate-900 border border-slate-300 rounded-xl px-3 py-2 text-xs" />
+        </div>
+        <div class="flex gap-2 pt-1">
+          <button type="button" onclick="closeModal('modal-liquidation')" class="w-1/3 bg-slate-100 text-slate-700 font-bold text-xs py-2.5 rounded-xl">Cancelar</button>
+          <button type="submit" class="w-2/3 bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-xs py-2.5 rounded-xl">Confirmar Entrega</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: CONFIRMACIÓN DE ELIMINACIÓN -->
+  <div id="modal-confirm" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card w-full max-w-xs rounded-2xl p-4 space-y-3 text-center shadow-2xl">
+      <h3 class="text-sm font-extrabold text-slate-900" id="confirm-title">¿Estás seguro?</h3>
+      <p class="text-xs text-slate-600" id="confirm-msg"></p>
+      <div class="flex gap-2 pt-1">
+        <button onclick="closeModal('modal-confirm')" class="w-1/2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs py-2.5 rounded-xl">Cancelar</button>
+        <button id="confirm-ok-btn" class="w-1/2 bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-xs py-2.5 rounded-xl">Eliminar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: COMPROBANTE EN IMAGEN PNG -->
   <div id="modal-receipt" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-start justify-center p-2 pt-3 overflow-y-auto">
     <div class="glass-card w-full max-w-xs rounded-2xl p-3 space-y-2.5 border border-slate-200 shadow-2xl text-center">
       <div class="flex items-center justify-between">
-        <h3 class="text-xs font-extrabold text-slate-900">Comprobante de Pago</h3>
+        <h3 class="text-xs font-extrabold text-slate-900" id="receipt-modal-title">Comprobante</h3>
         <button onclick="closeModal('modal-receipt')" class="w-6 h-6 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">✕</button>
       </div>
-      <canvas id="receipt-canvas" width="380" height="510" class="hidden"></canvas>
-      <img id="receipt-preview" alt="Comprobante" class="w-full max-h-72 object-contain rounded-xl border border-slate-200 bg-white mx-auto" />
+      <canvas id="receipt-canvas" width="380" height="540" class="hidden"></canvas>
+      <img id="receipt-preview" alt="Comprobante" class="w-full max-h-80 object-contain rounded-xl border border-slate-200 bg-white mx-auto" />
       <div class="space-y-1.5">
-        <button onclick="shareReceiptWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-700 active:scale-[0.99] text-white font-extrabold text-xs py-2.5 rounded-xl flex items-center justify-center gap-1.5 shadow-sm transition">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 005.83 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.42zm-8.46 18.36h-.01a9.9 9.9 0 01-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.9 9.9 0 01-1.52-5.27c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 012.9 7c0 5.46-4.44 9.88-9.9 9.88zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+        <button onclick="shareReceiptWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs py-2.5 rounded-xl flex items-center justify-center gap-1.5">
           Compartir por WhatsApp
         </button>
         <div class="grid grid-cols-2 gap-1.5">
-          <button onclick="shareReceiptImage()" class="bg-slate-800 hover:bg-slate-900 text-white font-bold text-xs py-2 rounded-xl transition">Otras apps</button>
-          <button onclick="downloadReceiptImage()" class="bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs py-2 rounded-xl transition">Descargar</button>
+          <button onclick="shareReceiptImage()" class="bg-slate-800 hover:bg-slate-900 text-white font-bold text-xs py-2 rounded-xl">Otras apps</button>
+          <button onclick="downloadReceiptImage()" class="bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs py-2 rounded-xl">Descargar</button>
         </div>
       </div>
     </div>
@@ -474,10 +656,17 @@
     <p class="text-sm font-bold text-sky-300" id="camera-slot-label">Foto</p>
     <video id="camera-video" autoplay playsinline class="w-full max-w-sm rounded-2xl border border-sky-400/40 bg-black"></video>
     <canvas id="camera-canvas" class="hidden"></canvas>
-    <div class="flex gap-3 w-full max-w-sm">
-      <button onclick="closeLiveCamera()" class="w-1/3 bg-white/15 text-white font-bold text-sm py-3 rounded-xl">Cancelar</button>
-      <button onclick="captureLivePhoto()" class="w-2/3 bg-sky-300 text-slate-950 font-extrabold text-sm py-3 rounded-xl">📸 Capturar</button>
+    <div class="flex gap-2 w-full max-w-sm">
+      <button onclick="closeLiveCamera()" class="w-1/4 bg-white/15 text-white font-bold text-xs py-3 rounded-xl">Cancelar</button>
+      <button id="btn-skip-photo" onclick="saveMonthlyLogWithoutPhoto()" class="hidden w-1/4 bg-amber-500 text-white font-bold text-xs py-3 rounded-xl">Sin foto</button>
+      <button onclick="captureLivePhoto()" class="flex-1 bg-sky-300 text-slate-950 font-extrabold text-sm py-3 rounded-xl">📸 Capturar</button>
     </div>
+  </div>
+
+  <!-- MODAL: VER FOTO GRANDE -->
+  <div id="modal-photo-view" class="hidden fixed inset-0 z-50 bg-black/90 flex flex-col items-center justify-center p-3 gap-3" onclick="closeModal('modal-photo-view')">
+    <img id="photo-view-img" src="" class="max-w-full max-h-[80vh] rounded-2xl border border-white/20" />
+    <button class="bg-white/20 text-white font-bold text-xs px-5 py-2 rounded-xl">Cerrar</button>
   </div>
 
   <!-- MODAL: GESTIÓN DE USUARIOS -->
@@ -490,23 +679,19 @@
         </div>
         <button onclick="closeModal('modal-users')" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">✕</button>
       </div>
-
       <form id="modal-add-user-form" class="space-y-2 bg-slate-50 border border-slate-200 rounded-xl p-3" autocomplete="off">
         <div class="grid grid-cols-2 gap-2">
-          <input id="modal-new-user-name" type="text" required placeholder="Usuario (ej. carlos)" autocapitalize="none"
-            class="bg-white text-slate-900 placeholder-slate-400 border border-slate-300 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-sky-600" />
-          <input id="modal-new-user-pass" type="text" required placeholder="Contraseña"
-            class="bg-white text-slate-900 placeholder-slate-400 border border-slate-300 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-sky-600" />
+          <input id="modal-new-user-name" type="text" required placeholder="Usuario" autocapitalize="none" class="bg-white text-slate-900 border border-slate-300 rounded-xl px-3 py-2 text-xs" />
+          <input id="modal-new-user-pass" type="text" required placeholder="Contraseña" class="bg-white text-slate-900 border border-slate-300 rounded-xl px-3 py-2 text-xs" />
         </div>
         <div class="flex gap-2">
-          <select id="modal-new-user-role" class="flex-1 bg-white text-slate-900 border border-slate-300 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-sky-600">
+          <select id="modal-new-user-role" class="flex-1 bg-white text-slate-900 border border-slate-300 rounded-xl px-2.5 py-2 text-xs">
             <option value="Operador">Operador</option>
             <option value="Admin">Admin</option>
           </select>
-          <button type="submit" class="bg-sky-600 hover:bg-sky-700 active:scale-95 text-white font-extrabold text-xs px-4 rounded-xl transition">Agregar</button>
+          <button type="submit" class="bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs px-4 rounded-xl">Agregar</button>
         </div>
       </form>
-
       <div id="modal-users-list" class="space-y-2 max-h-60 overflow-y-auto"></div>
     </div>
   </div>
@@ -514,25 +699,8 @@
   <!-- TOAST -->
   <div id="toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-lg whitespace-nowrap"></div>
 
-  <!-- CONEXIÓN FIREBASE CLOUD FIRESTORE -->
+  <!-- CONEXIÓN FIREBASE CLOUD FIRESTORE (Colecciones separadas para evitar límite de 1 MB y colisiones) -->
   <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
-    import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
-
-    const firebaseConfig = {
-      apiKey: "AIzaSyAialyDE16XysvtRnf1FyJiLl0Q3v9bO1o",
-      authDomain: "cochera-san-luis.firebaseapp.com",
-      projectId: "cochera-san-luis",
-      storageBucket: "cochera-san-luis.firebasestorage.app",
-      messagingSenderId: "345145325223",
-      appId: "1:345145325223:web:4fba425828f4f11bf28d82",
-      measurementId: "G-KHHVQJ5EF7"
-    };
-
-    const app = initializeApp(firebaseConfig);
-    const db = getFirestore(app);
-    const stateRef = doc(db, "cochera_san_luis", "estado_actual");
-
     function setSyncBadge(text, ok) {
       const el = document.getElementById('sync-status');
       if (!el) return;
@@ -542,39 +710,165 @@
         : 'text-[10px] font-bold px-2 py-1 rounded-lg bg-rose-100 text-rose-800 border border-rose-200';
     }
 
-    // Guardar estado en la nube
-    window.saveStateToCloud = async function(data) {
+    (async () => {
       try {
-        await setDoc(stateRef, {
-          stands: data.stands || {},
-          history: Array.isArray(data.history) ? data.history : [],
-          rates: data.rates || {},
-          users: Array.isArray(data.users) ? data.users : [],
-          updatedAt: Date.now()
+        const { initializeApp } = await import("https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js");
+        const {
+          getFirestore,
+          doc,
+          collection,
+          setDoc,
+          deleteDoc,
+          onSnapshot
+        } = await import("https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js");
+
+        const firebaseConfig = {
+          apiKey: "AIzaSyAialyDE16XysvtRnf1FyJiLl0Q3v9bO1o",
+          authDomain: "cochera-san-luis.firebaseapp.com",
+          projectId: "cochera-san-luis",
+          storageBucket: "cochera-san-luis.firebasestorage.app",
+          messagingSenderId: "345145325223",
+          appId: "1:345145325223:web:4fba425828f4f11bf28d82",
+          measurementId: "G-KHHVQJ5EF7"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+
+        // Referencias a colecciones independientes (sin límite de 1 MB global)
+        const configRef = doc(db, "cochera_san_luis_v2", "config");
+        const standsCol = collection(db, "cochera_san_luis_v2", "datos", "stands");
+        const historyCol = collection(db, "cochera_san_luis_v2", "datos", "history");
+        const expensesCol = collection(db, "cochera_san_luis_v2", "datos", "expenses");
+        const liquidationsCol = collection(db, "cochera_san_luis_v2", "datos", "liquidations");
+        // Referencia antigua solo para migración/respaldo si ya tenías datos ahí
+        const legacyRef = doc(db, "cochera_san_luis", "estado_actual");
+
+        // Escrituras atómicas por documento
+        window.cloudSync = {
+          saveConfig: async (rates, users) => {
+            try {
+              await setDoc(configRef, { rates: rates || {}, users: users || [], updatedAt: Date.now() }, { merge: true });
+              setSyncBadge('En línea', true);
+            } catch (e) {
+              console.error("Error guardando config:", e);
+              setSyncBadge('Sin red', false);
+            }
+          },
+          saveStand: async (standId, data) => {
+            try {
+              await setDoc(doc(standsCol, String(standId)), { ...data, updatedAt: Date.now() });
+              setSyncBadge('En línea', true);
+            } catch (e) {
+              console.error("Error guardando stand:", e);
+              setSyncBadge('Sin red', false);
+              if (window.showToast) window.showToast('Error al guardar stand en la nube');
+            }
+          },
+          deleteStand: async (standId) => {
+            try {
+              await deleteDoc(doc(standsCol, String(standId)));
+              setSyncBadge('En línea', true);
+            } catch (e) {
+              console.error("Error liberando stand:", e);
+              setSyncBadge('Sin red', false);
+            }
+          },
+          saveHistoryItem: async (rec) => {
+            try {
+              await setDoc(doc(historyCol, String(rec.id)), rec);
+              setSyncBadge('En línea', true);
+            } catch (e) {
+              console.error("Error guardando cobro:", e);
+              setSyncBadge('Sin red', false);
+            }
+          },
+          saveExpense: async (exp) => {
+            try {
+              await setDoc(doc(expensesCol, String(exp.id)), exp);
+              setSyncBadge('En línea', true);
+            } catch (e) {
+              console.error("Error guardando egreso:", e);
+              setSyncBadge('Sin red', false);
+            }
+          },
+          deleteExpense: async (id) => {
+            try {
+              await deleteDoc(doc(expensesCol, String(id)));
+              setSyncBadge('En línea', true);
+            } catch (e) {
+              console.error("Error eliminando egreso:", e);
+              setSyncBadge('Sin red', false);
+            }
+          },
+          saveLiquidation: async (liq) => {
+            try {
+              await setDoc(doc(liquidationsCol, String(liq.id)), liq);
+              setSyncBadge('En línea', true);
+            } catch (e) {
+              console.error("Error guardando liquidación:", e);
+              setSyncBadge('Sin red', false);
+            }
+          },
+          deleteLiquidation: async (id) => {
+            try {
+              await deleteDoc(doc(liquidationsCol, String(id)));
+              setSyncBadge('En línea', true);
+            } catch (e) {
+              console.error("Error eliminando liquidación:", e);
+              setSyncBadge('Sin red', false);
+            }
+          }
+        };
+
+        // Escucha en tiempo real de cada colección por separado
+        onSnapshot(configRef, (snap) => {
+          if (snap.exists() && window.applyCloudSection) {
+            const d = snap.data();
+            window.applyCloudSection('config', d);
+          }
+          setSyncBadge('En línea', true);
+        }, () => setSyncBadge('Sin red', false));
+
+        onSnapshot(standsCol, (snap) => {
+          const stands = {};
+          snap.forEach(d => { stands[d.id] = d.data(); });
+          if (window.applyCloudSection) window.applyCloudSection('stands', stands);
+          setSyncBadge('En línea', true);
+        }, () => setSyncBadge('Sin red', false));
+
+        onSnapshot(historyCol, (snap) => {
+          const items = [];
+          snap.forEach(d => items.push(d.data()));
+          items.sort((a, b) => (b.exitTime || 0) - (a.exitTime || 0));
+          if (window.applyCloudSection) window.applyCloudSection('history', items);
         });
-        setSyncBadge('En línea', true);
-      } catch (e) {
-        console.error("Error guardando en Firestore:", e);
+
+        onSnapshot(expensesCol, (snap) => {
+          const items = [];
+          snap.forEach(d => items.push(d.data()));
+          items.sort((a, b) => (b.time || 0) - (a.time || 0));
+          if (window.applyCloudSection) window.applyCloudSection('expenses', items);
+        });
+
+        onSnapshot(liquidationsCol, (snap) => {
+          const items = [];
+          snap.forEach(d => items.push(d.data()));
+          items.sort((a, b) => (b.time || 0) - (a.time || 0));
+          if (window.applyCloudSection) window.applyCloudSection('liquidations', items);
+        });
+
+        // Migración única automática si existen datos en el documento antiguo y la nueva colección está vacía
+        onSnapshot(legacyRef, (snap) => {
+          if (snap.exists() && window.applyLegacyCloudStateIfEmpty) {
+            window.applyLegacyCloudStateIfEmpty(snap.data());
+          }
+        });
+      } catch (err) {
+        console.warn("Firebase no disponible, operando en modo local:", err);
         setSyncBadge('Sin red', false);
       }
-    };
-
-    // Escuchar cambios en tiempo real desde cualquier dispositivo
-    onSnapshot(stateRef, (snap) => {
-      if (snap.exists()) {
-        const cloudData = snap.data();
-        if (window.applyCloudState) {
-          window.applyCloudState(cloudData);
-        }
-      } else if (window.getLocalStateForCloud) {
-        // Primera vez: subir estado inicial a la nube
-        window.saveStateToCloud(window.getLocalStateForCloud());
-      }
-      setSyncBadge('En línea', true);
-    }, (err) => {
-      console.error("Error escuchando Firestore:", err);
-      setSyncBadge('Sin red', false);
-    });
+    })();
   </script>
 
   <script>
@@ -586,19 +880,12 @@
     let state = {
       stands: {},
       history: [],
+      expenses: [],
+      liquidations: [],
       rates: {
-        hourMoto: 2,
-        hourTriciclo: 2.5,
-        hourCamioneta: 5,
-        hourAuto: 3,
-        dayMoto: 5,
-        dayTriciclo: 7,
-        dayCamioneta: 15,
-        dayAuto: 10,
-        monthMoto: 100,
-        monthTriciclo: 140,
-        monthCamioneta: 300,
-        monthAuto: 220
+        hourMoto: 2, hourTriciclo: 2.5, hourCamioneta: 5, hourAuto: 3,
+        dayMoto: 5, dayTriciclo: 7, dayCamioneta: 15, dayAuto: 10,
+        monthMoto: 100, monthTriciclo: 140, monthCamioneta: 300, monthAuto: 220
       },
       users: [
         { username: 'admin', pass: '1234', role: 'Admin' },
@@ -612,30 +899,33 @@
     let tempPhotos = [null, null, null, null];
     let activePhotoSlot = 0;
     let cameraStream = null;
+    let cameraMode = 'stand'; // 'stand' | 'monthly'
+    let currentHistorySubtab = 'ingresos';
     let lastReceiptBlob = null;
+    let lastReceiptObjectUrl = null;
     let lastReceiptName = 'ticket_cochera_san_luis.png';
-    let lastReceiptRecord = null;
+    let lastReceiptText = '';
+    let lastReceiptPhone = '';
 
-    window.getLocalStateForCloud = function() {
-      return state;
-    };
+    window.getLocalStateForCloud = () => state;
 
-    window.applyCloudState = function(parsed) {
-      if (!parsed) return;
-      state = {
-        stands: parsed.stands || {},
-        history: Array.isArray(parsed.history) ? parsed.history : [],
-        rates: { ...state.rates, ...(parsed.rates || {}) },
-        users: Array.isArray(parsed.users) && parsed.users.length > 0 ? parsed.users : state.users
-      };
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch (e) {}
+    window.applyCloudSection = function(section, data) {
+      if (section === 'config' && data) {
+        if (data.rates) state.rates = { ...state.rates, ...data.rates };
+        if (Array.isArray(data.users) && data.users.length > 0) state.users = data.users;
+      } else if (section === 'stands' && data) {
+        state.stands = data;
+      } else if (section === 'history' && Array.isArray(data)) {
+        state.history = data;
+      } else if (section === 'expenses' && Array.isArray(data)) {
+        state.expenses = data;
+      } else if (section === 'liquidations' && Array.isArray(data)) {
+        state.liquidations = data;
+      }
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
       renderMap();
       renderSearchResults();
-      if (!document.getElementById('view-history').classList.contains('hidden')) {
-        renderHistory();
-      }
+      if (!document.getElementById('view-history').classList.contains('hidden')) renderHistory();
       if (!document.getElementById('view-settings').classList.contains('hidden')) {
         loadRatesIntoForm();
         renderUsersList();
@@ -646,6 +936,23 @@
       }
     };
 
+    window.applyLegacyCloudStateIfEmpty = function(parsed) {
+      if (!parsed) return;
+      const isEmpty = Object.keys(state.stands || {}).length === 0 && (state.history || []).length === 0;
+      if (!isEmpty) return;
+      state = {
+        stands: parsed.stands || {},
+        history: Array.isArray(parsed.history) ? parsed.history : [],
+        expenses: Array.isArray(parsed.expenses) ? parsed.expenses : [],
+        liquidations: Array.isArray(parsed.liquidations) ? parsed.liquidations : [],
+        rates: { ...state.rates, ...(parsed.rates || {}) },
+        users: Array.isArray(parsed.users) && parsed.users.length > 0 ? parsed.users : state.users
+      };
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      renderMap();
+      renderSearchResults();
+    };
+
     function loadState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
@@ -654,6 +961,8 @@
           state = {
             stands: parsed.stands || {},
             history: Array.isArray(parsed.history) ? parsed.history : [],
+            expenses: Array.isArray(parsed.expenses) ? parsed.expenses : [],
+            liquidations: Array.isArray(parsed.liquidations) ? parsed.liquidations : [],
             rates: { ...state.rates, ...(parsed.rates || {}) },
             users: Array.isArray(parsed.users) && parsed.users.length > 0 ? parsed.users : state.users
           };
@@ -662,41 +971,43 @@
     }
 
     function saveState() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch (e) {
-        showToast('No se pudo guardar localmente');
-      }
-      if (window.saveStateToCloud) {
-        window.saveStateToCloud(state);
-      }
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
     }
 
-    function getTodayISO() {
-      const d = new Date();
+    function getLocalISODate(ts) {
+      const d = new Date(ts);
       const y = d.getFullYear();
       const m = String(d.getMonth() + 1).padStart(2, '0');
       const day = String(d.getDate()).padStart(2, '0');
       return `${y}-${m}-${day}`;
     }
 
+    function getTodayISO() {
+      return getLocalISODate(Date.now());
+    }
+
     function formatDateTime(ts) {
       const d = new Date(ts);
-      const day = String(d.getDate()).padStart(2, '0');
-      const mon = String(d.getMonth() + 1).padStart(2, '0');
-      const hh = String(d.getHours()).padStart(2, '0');
-      const mm = String(d.getMinutes()).padStart(2, '0');
-      return `${day}/${mon} ${hh}:${mm}`;
+      return `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+    }
+
+    function formatDateOnly(ts) {
+      const d = new Date(ts);
+      return `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}/${d.getFullYear()}`;
     }
 
     function toDateTimeLocalValue(ts) {
       const d = new Date(ts);
-      const y = d.getFullYear();
-      const mon = String(d.getMonth() + 1).padStart(2, '0');
-      const day = String(d.getDate()).padStart(2, '0');
-      const hh = String(d.getHours()).padStart(2, '0');
-      const mm = String(d.getMinutes()).padStart(2, '0');
-      return `${y}-${mon}-${day}T${hh}:${mm}`;
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}T${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
     }
 
     function updateClock() {
@@ -733,31 +1044,66 @@
 
       if (plan === 'hour') {
         const totalHours = Math.max(1, Math.ceil(ms / (1000 * 60 * 60)));
+        const defaultHourRate = getRateForVehicle(rental.vehicle, 'hour');
         const dayRate = getRateForVehicle(rental.vehicle, 'day');
+        const hasCustomHourRate = rental.customRate != null && Number(rental.customRate) !== defaultHourRate;
         const fullDays = Math.floor(totalHours / 24);
         const remHours = totalHours % 24;
 
-        let total = 0;
-        if (dayRate > 0) {
-          const remCost = remHours > 0 ? Math.min(remHours * unitRate, dayRate) : 0;
-          total = (fullDays * dayRate) + remCost;
-        } else {
-          total = totalHours * unitRate;
+        if (hasCustomHourRate || dayRate <= 0) {
+          const total = totalHours * unitRate;
+          return {
+            days: totalHours, unitLabel: 'hora(s)', unitRate, total,
+            baseLabel: `${totalHours} hora(s) × S/ ${unitRate.toFixed(2)}`,
+            baseAmount: total,
+            extraHours: 0, extraLabel: '', extraAmount: 0
+          };
         }
 
-        const label = fullDays > 0
-          ? `${fullDays} día(s)${remHours > 0 ? ` y ${remHours} hora(s)` : ''}`
-          : `${totalHours} hora(s)${dayRate > 0 && totalHours * unitRate >= dayRate ? ' (tope día)' : ''}`;
-        return { days: totalHours, unitLabel: label, unitRate, total, detailText: label };
+        const baseAmount = fullDays * dayRate;
+        const extraAmount = remHours > 0 ? Math.min(remHours * unitRate, dayRate) : 0;
+        const total = fullDays > 0 ? baseAmount + extraAmount : Math.min(totalHours * unitRate, dayRate);
+        return {
+          days: totalHours, unitLabel: 'hora(s)', unitRate, total,
+          baseLabel: fullDays > 0 ? `${fullDays} día(s) × S/ ${dayRate.toFixed(2)}` : `${totalHours} hora(s) × S/ ${unitRate.toFixed(2)}`,
+          baseAmount: fullDays > 0 ? baseAmount : total,
+          extraHours: fullDays > 0 ? remHours : 0,
+          extraLabel: fullDays > 0 && remHours > 0 ? `+ ${remHours} hora(s) extra × S/ ${unitRate.toFixed(2)}` : '',
+          extraAmount: fullDays > 0 ? extraAmount : 0
+        };
       }
 
       if (plan === 'month') {
         const months = Math.max(1, Math.ceil(ms / (1000 * 60 * 60 * 24 * 30)));
-        return { days: months, unitLabel: 'mes(es)', unitRate, total: months * unitRate };
+        const total = months * unitRate;
+        return {
+          days: months, unitLabel: 'mes(es)', unitRate, total,
+          baseLabel: `${months} mes(es) × S/ ${unitRate.toFixed(2)}`, baseAmount: total,
+          extraHours: 0, extraLabel: '', extraAmount: 0
+        };
       }
 
-      const days = Math.max(1, Math.ceil(ms / (1000 * 60 * 60 * 24)));
-      return { days, unitLabel: 'día(s)', unitRate, total: days * unitRate };
+      const totalHours = Math.max(1, Math.ceil(ms / (1000 * 60 * 60)));
+      const fullDays = Math.floor(totalHours / 24);
+      const remHours = totalHours % 24;
+      if (fullDays === 0) {
+        return {
+          days: 1, unitLabel: 'día(s)', unitRate, total: unitRate,
+          baseLabel: `1 día × S/ ${unitRate.toFixed(2)}`, baseAmount: unitRate,
+          extraHours: 0, extraLabel: '', extraAmount: 0
+        };
+      }
+      const baseAmount = fullDays * unitRate;
+      const proportionalHourRate = unitRate / 24;
+      const extraAmount = remHours > 0 ? Math.min(remHours * proportionalHourRate, unitRate) : 0;
+      return {
+        days: fullDays, unitLabel: remHours > 0 ? `día(s) y ${remHours}h` : 'día(s)',
+        unitRate, total: baseAmount + extraAmount,
+        baseLabel: `${fullDays} día(s) × S/ ${unitRate.toFixed(2)}`, baseAmount,
+        extraHours: remHours,
+        extraLabel: remHours > 0 ? `+ ${remHours} hora(s) extra × S/ ${proportionalHourRate.toFixed(2)} (${unitRate.toFixed(2)}÷24)` : '',
+        extraAmount
+      };
     }
 
     function showToast(msg) {
@@ -770,30 +1116,19 @@
     }
 
     function switchTab(tab) {
-      const views = ['map', 'history', 'settings'];
-      views.forEach(v => {
+      ['map', 'history', 'settings'].forEach(v => {
         document.getElementById('view-' + v).classList.toggle('hidden', v !== tab);
         const btn = document.getElementById('tab-' + v);
-        if (v === tab) {
-          btn.classList.add('text-sky-700', 'font-bold');
-          btn.classList.remove('text-slate-500', 'font-semibold');
-        } else {
-          btn.classList.remove('text-sky-700', 'font-bold');
-          btn.classList.add('text-slate-500', 'font-semibold');
-        }
+        btn.classList.toggle('text-sky-700', v === tab);
+        btn.classList.toggle('font-bold', v === tab);
+        btn.classList.toggle('text-slate-500', v !== tab);
+        btn.classList.toggle('font-semibold', v !== tab);
       });
       if (tab === 'history') renderHistory();
       if (tab === 'settings') {
         loadRatesIntoForm();
         renderUsersList();
       }
-    }
-
-    function focusSearch() {
-      switchTab('map');
-      const input = document.getElementById('quick-search');
-      input.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      setTimeout(() => input.focus(), 180);
     }
 
     function clearSearch() {
@@ -811,41 +1146,29 @@
       const btnClear = document.getElementById('btn-clear-search');
       const box = document.getElementById('search-results');
       if (!btnClear || !box) return;
-
       btnClear.classList.toggle('hidden', qRaw.length === 0);
       if (!q) {
         box.classList.add('hidden');
         box.innerHTML = '';
         return;
       }
-
-      const matches = Object.entries(state.stands).filter(([id, r]) => {
-        return normalizeText(id).includes(q) ||
-          normalizeText(r.plate).includes(q) ||
-          normalizeText(r.name).includes(q) ||
-          normalizeText(r.phone).includes(q);
-      });
-
+      const matches = Object.entries(state.stands).filter(([id, r]) =>
+        normalizeText(id).includes(q) || normalizeText(r.plate).includes(q) ||
+        normalizeText(r.name).includes(q) || normalizeText(r.phone).includes(q)
+      );
       box.classList.remove('hidden');
       if (matches.length === 0) {
-        box.innerHTML = `<div class="text-xs text-slate-500 text-center py-2">No se encontraron vehículos para "${qRaw}"</div>`;
+        box.innerHTML = `<div class="text-xs text-slate-500 text-center py-2">No se encontraron vehículos para "${escapeHtml(qRaw)}"</div>`;
         return;
       }
-
       box.innerHTML = matches.map(([id, r]) => {
         const isMonthly = r.plan === 'month';
-        const btnCls = isMonthly
-          ? 'bg-sky-50 hover:bg-sky-100 border-sky-300'
-          : 'bg-rose-50 hover:bg-rose-100 border-rose-200';
-        const tagCls = isMonthly ? 'text-sky-700' : 'text-rose-600';
-        const statusTxt = isMonthly ? (r.isOutside ? ' (Afuera)' : ' (Mes)') : '';
-        return `
-        <button onclick="openDetailModal('${id}')" class="w-full flex items-center justify-between ${btnCls} border rounded-xl px-3 py-2 text-left transition">
+        return `<button onclick="openDetailModal('${id}')" class="w-full flex items-center justify-between ${isMonthly ? 'bg-sky-50 border-sky-300' : 'bg-rose-50 border-rose-200'} border rounded-xl px-3 py-2 text-left">
           <div>
-            <p class="text-xs font-extrabold text-slate-900">${r.plate} <span class="text-sky-700">• Stand ${id}${statusTxt}</span></p>
-            <p class="text-[11px] text-slate-600">${r.name || 'Sin nombre'}${r.phone ? ' • ' + r.phone : ''}</p>
+            <p class="text-xs font-extrabold text-slate-900">${escapeHtml(r.plate)} <span class="text-sky-700">• Stand ${id}${isMonthly ? (r.isOutside ? ' (Afuera)' : ' (Mes)') : ''}</span></p>
+            <p class="text-[11px] text-slate-600">${escapeHtml(r.name || 'Sin nombre')}${r.phone ? ' • ' + escapeHtml(r.phone) : ''}</p>
           </div>
-          <span class="text-xs font-bold ${tagCls}">Ver →</span>
+          <span class="text-xs font-bold ${isMonthly ? 'text-sky-700' : 'text-rose-600'}">Ver →</span>
         </button>`;
       }).join('');
     }
@@ -853,56 +1176,48 @@
     function renderMap() {
       const container = document.getElementById('zones-container');
       let occupied = 0;
-      const html = ZONES.map(zone => {
+      container.innerHTML = ZONES.map(zone => {
         let cells = '';
         for (let i = 1; i <= 10; i++) {
           const id = zone + i;
           const r = state.stands[id];
           if (r) {
             occupied++;
-            const isMonthly = r.plan === 'month';
-            if (isMonthly) {
-              const colorCls = r.isOutside
-                ? 'bg-sky-50 hover:bg-sky-100 border-dashed border-sky-400'
-                : 'bg-sky-200 hover:bg-sky-300 border-sky-400';
-              cells += `
-              <button onclick="openDetailModal('${id}')" class="stand-btn rounded-xl p-1.5 ${colorCls} border text-center flex flex-col items-center justify-center min-h-[52px]">
+            if (r.plan === 'month') {
+              const cls = r.isOutside ? 'bg-sky-50 border-dashed border-sky-400' : 'bg-sky-200 border-sky-400';
+              cells += `<button onclick="openDetailModal('${id}')" class="stand-btn rounded-xl p-1.5 ${cls} border text-center flex flex-col items-center justify-center min-h-[52px]">
                 <span class="text-[10px] font-bold text-sky-900">${id}</span>
-                <span class="text-[9px] font-extrabold text-sky-950 truncate w-full">${r.plate}</span>
+                <span class="text-[9px] font-extrabold text-sky-950 truncate w-full">${escapeHtml(r.plate)}</span>
                 <span class="text-[8px] font-bold text-sky-800 leading-none">${r.isOutside ? 'Afuera' : 'Mes'}</span>
               </button>`;
             } else {
-              cells += `
-              <button onclick="openDetailModal('${id}')" class="stand-btn rounded-xl p-1.5 bg-rose-100 hover:bg-rose-200 border border-rose-300 text-center flex flex-col items-center justify-center min-h-[52px]">
+              cells += `<button onclick="openDetailModal('${id}')" class="stand-btn rounded-xl p-1.5 bg-rose-100 hover:bg-rose-200 border border-rose-300 text-center flex flex-col items-center justify-center min-h-[52px]">
                 <span class="text-[10px] font-bold text-rose-700">${id}</span>
-                <span class="text-[9px] font-extrabold text-rose-950 truncate w-full">${r.plate}</span>
+                <span class="text-[9px] font-extrabold text-rose-950 truncate w-full">${escapeHtml(r.plate)}</span>
               </button>`;
             }
           } else {
-            cells += `
-              <button onclick="openRentModal('${id}')" class="stand-btn rounded-xl p-1.5 bg-emerald-100 hover:bg-emerald-200 border border-emerald-300 text-center flex flex-col items-center justify-center min-h-[52px]">
-                <span class="text-xs font-extrabold text-emerald-900">${id}</span>
-                <span class="text-[9px] font-medium text-emerald-700">Libre</span>
-              </button>`;
+            cells += `<button onclick="openRentModal('${id}')" class="stand-btn rounded-xl p-1.5 bg-emerald-100 hover:bg-emerald-200 border border-emerald-300 text-center flex flex-col items-center justify-center min-h-[52px]">
+              <span class="text-xs font-extrabold text-emerald-900">${id}</span>
+              <span class="text-[9px] font-medium text-emerald-700">Libre</span>
+            </button>`;
           }
         }
-        return `
-          <div class="glass-card rounded-2xl p-2.5 space-y-2">
-            <div class="flex items-center justify-between px-1">
-              <span class="text-xs font-extrabold text-sky-700">Zona ${zone}</span>
-              <span class="text-[10px] text-slate-500 font-medium">${zone}1 - ${zone}10</span>
-            </div>
-            <div class="grid stand-grid gap-1.5">${cells}</div>
-          </div>`;
+        return `<div class="glass-card rounded-2xl p-2.5 space-y-2">
+          <div class="flex items-center justify-between px-1">
+            <span class="text-xs font-extrabold text-sky-700">Zona ${zone}</span>
+            <span class="text-[10px] text-slate-500 font-medium">${zone}1 - ${zone}10</span>
+          </div>
+          <div class="grid stand-grid gap-1.5">${cells}</div>
+        </div>`;
       }).join('');
 
-      container.innerHTML = html;
       document.getElementById('stat-occupied').textContent = occupied;
       document.getElementById('stat-free').textContent = 50 - occupied;
 
       const today = getTodayISO();
       const todaySum = state.history
-        .filter(h => new Date(h.exitTime).toISOString().slice(0, 10) === today)
+        .filter(h => getLocalISODate(h.exitTime) === today)
         .reduce((acc, h) => acc + Number(h.total || 0), 0);
       document.getElementById('stat-today').textContent = `S/ ${todaySum.toFixed(0)}`;
     }
@@ -912,7 +1227,6 @@
       editingMode = isEdit;
       document.getElementById('rent-modal-title').textContent = isEdit ? 'Editar Stand' : 'Registrar Ingreso';
       document.getElementById('rent-stand-label').textContent = `Stand ${standId}`;
-
       if (isEdit && state.stands[standId]) {
         const r = state.stands[standId];
         document.getElementById('rent-plate').value = r.plate || '';
@@ -924,8 +1238,7 @@
         document.getElementById('rent-custom-rate').value = r.customRate != null ? r.customRate : getRateForVehicle(r.vehicle, r.plan || 'day');
         tempPhotos = Array.isArray(r.photos) ? [...r.photos] : [null, null, null, null];
       } else {
-        const prefill = document.getElementById('quick-search').value.trim().toUpperCase();
-        document.getElementById('rent-plate').value = prefill;
+        document.getElementById('rent-plate').value = document.getElementById('quick-search').value.trim().toUpperCase();
         document.getElementById('rent-name').value = '';
         document.getElementById('rent-phone').value = '';
         document.getElementById('rent-entry-time').value = toDateTimeLocalValue(Date.now());
@@ -934,7 +1247,7 @@
         document.getElementById('rent-custom-rate').value = getRateForVehicle('Auto', 'day');
         tempPhotos = [null, null, null, null];
       }
-
+      updateRentExpiryPreview();
       renderRentPhotos();
       document.getElementById('modal-rent').classList.remove('hidden');
     }
@@ -943,38 +1256,49 @@
       const vehicle = document.getElementById('rent-vehicle').value;
       const plan = document.getElementById('rent-plan').value;
       document.getElementById('rent-custom-rate').value = getRateForVehicle(vehicle, plan);
+      updateRentExpiryPreview();
+    }
+
+    function updateRentExpiryPreview() {
+      const plan = document.getElementById('rent-plan').value;
+      const el = document.getElementById('rent-expiry-preview');
+      if (plan !== 'month') {
+        el.classList.add('hidden');
+        return;
+      }
+      const val = document.getElementById('rent-entry-time').value;
+      const entryTs = val ? new Date(val).getTime() : Date.now();
+      const expTs = entryTs + (30 * 24 * 60 * 60 * 1000);
+      el.textContent = `Vencimiento del mes: ${formatDateOnly(expTs)} (30 días)`;
+      el.classList.remove('hidden');
     }
 
     function renderRentPhotos() {
-      const grid = document.getElementById('rent-photos-grid');
-      grid.innerHTML = PHOTO_LABELS.map((label, idx) => {
+      document.getElementById('rent-photos-grid').innerHTML = PHOTO_LABELS.map((label, idx) => {
         const src = tempPhotos[idx];
         return src
-          ? `<div class="relative rounded-xl overflow-hidden border border-slate-300 bg-slate-100 aspect-square">
+          ? `<div class="relative rounded-xl overflow-hidden border border-slate-300 aspect-square">
                <img src="${src}" class="w-full h-full object-cover" />
-               <button type="button" onclick="removePhoto(${idx})" class="absolute top-0.5 right-0.5 bg-rose-600 text-white text-[9px] w-4 h-4 rounded-full font-bold">✕</button>
+               <button type="button" onclick="tempPhotos[${idx}]=null;renderRentPhotos()" class="absolute top-0.5 right-0.5 bg-rose-600 text-white text-[9px] w-4 h-4 rounded-full font-bold">✕</button>
              </div>`
-          : `<button type="button" onclick="openLiveCamera(${idx})" class="rounded-xl border border-dashed border-sky-400 bg-sky-50 hover:bg-sky-100 aspect-square flex flex-col items-center justify-center text-[9px] text-sky-700 font-bold">
-               <span class="text-sm">📷</span>
-               <span>${label}</span>
+          : `<button type="button" onclick="openLiveCamera(${idx},'stand')" class="rounded-xl border border-dashed border-sky-400 bg-sky-50 aspect-square flex flex-col items-center justify-center text-[9px] text-sky-700 font-bold">
+               <span class="text-sm">📷</span><span>${label}</span>
              </button>`;
       }).join('');
     }
 
-    function removePhoto(idx) {
-      tempPhotos[idx] = null;
-      renderRentPhotos();
-    }
-
-    async function openLiveCamera(slotIdx) {
+    async function openLiveCamera(slotIdx, mode = 'stand') {
+      cameraMode = mode;
       activePhotoSlot = slotIdx;
-      document.getElementById('camera-slot-label').textContent = `Foto: ${PHOTO_LABELS[slotIdx]}`;
+      document.getElementById('btn-skip-photo').classList.toggle('hidden', mode !== 'monthly');
+      document.getElementById('camera-slot-label').textContent = mode === 'monthly' ? 'Foto del movimiento mensual' : `Foto: ${PHOTO_LABELS[slotIdx]}`;
       document.getElementById('modal-camera').classList.remove('hidden');
       try {
         cameraStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false });
         document.getElementById('camera-video').srcObject = cameraStream;
       } catch (e) {
         showToast('No se pudo abrir la cámara');
+        if (mode === 'monthly') return;
         closeLiveCamera();
       }
     }
@@ -983,12 +1307,22 @@
       const video = document.getElementById('camera-video');
       const canvas = document.getElementById('camera-canvas');
       if (!video.videoWidth) return;
-      canvas.width = 480;
-      canvas.height = Math.round((video.videoHeight / video.videoWidth) * 480);
+      canvas.width = 320;
+      canvas.height = Math.round((video.videoHeight / video.videoWidth) * 320);
       canvas.getContext('2d').drawImage(video, 0, 0, canvas.width, canvas.height);
-      tempPhotos[activePhotoSlot] = canvas.toDataURL('image/jpeg', 0.55);
+      const dataUrl = canvas.toDataURL('image/jpeg', 0.45);
       closeLiveCamera();
-      renderRentPhotos();
+      if (cameraMode === 'monthly') {
+        commitMonthlyPresence(dataUrl);
+      } else {
+        tempPhotos[activePhotoSlot] = dataUrl;
+        renderRentPhotos();
+      }
+    }
+
+    function saveMonthlyLogWithoutPhoto() {
+      closeLiveCamera();
+      commitMonthlyPresence(null);
     }
 
     function closeLiveCamera() {
@@ -999,26 +1333,25 @@
       document.getElementById('modal-camera').classList.add('hidden');
     }
 
+    function viewPhotoLarge(src) {
+      document.getElementById('photo-view-img').src = src;
+      document.getElementById('modal-photo-view').classList.remove('hidden');
+    }
+
     function openDetailModal(standId) {
       const r = state.stands[standId];
       if (!r) return;
       activeStandId = standId;
       const now = Date.now();
       const cost = calculateCost(r, now);
-
       const diffMs = Math.max(0, now - r.entryTime);
-      const totalMins = Math.floor(diffMs / (1000 * 60));
-      const exactDays = Math.floor(totalMins / (60 * 24));
-      const exactHours = Math.floor((totalMins % (60 * 24)) / 60);
-      const exactMins = totalMins % 60;
-      let elapsedText = '';
-      if (exactDays > 0) {
-        elapsedText = `${exactDays} ${exactDays === 1 ? 'día' : 'días'} y ${exactHours} ${exactHours === 1 ? 'hora' : 'horas'}`;
-      } else if (exactHours > 0) {
-        elapsedText = `${exactHours} ${exactHours === 1 ? 'hora' : 'horas'} y ${exactMins} min`;
-      } else {
-        elapsedText = `${Math.max(1, exactMins)} min`;
-      }
+      const totalMins = Math.floor(diffMs / 60000);
+      const d = Math.floor(totalMins / 1440);
+      const h = Math.floor((totalMins % 1440) / 60);
+      const m = totalMins % 60;
+      const elapsedText = d > 0
+        ? `${d} día(s), ${h} hora(s) y ${m} min`
+        : (h > 0 ? `${h} hora(s) y ${m} min` : `${Math.max(1, m)} min`);
 
       document.getElementById('detail-stand').textContent = `Stand ${standId}`;
       document.getElementById('detail-plate').textContent = r.plate;
@@ -1026,40 +1359,46 @@
       document.getElementById('detail-vehicle').textContent = r.vehicle;
       document.getElementById('detail-entry').textContent = formatDateTime(r.entryTime);
       document.getElementById('detail-phone').textContent = r.phone || '-';
-      document.getElementById('detail-duration').textContent = `${elapsedText} • ${cost.days} ${cost.unitLabel} × S/ ${cost.unitRate.toFixed(2)}`;
-      document.getElementById('detail-total').textContent = `S/ ${cost.total.toFixed(2)}`;
+
+      document.getElementById('detail-duration').textContent = elapsedText;
+      document.getElementById('detail-base-label').textContent = cost.baseLabel;
+      document.getElementById('detail-base-amount').textContent = `S/ ${Number(cost.baseAmount).toFixed(2)}`;
+      const extraRow = document.getElementById('detail-extra-row');
+      if (cost.extraHours > 0) {
+        extraRow.classList.remove('hidden');
+        document.getElementById('detail-extra-label').textContent = cost.extraLabel;
+        document.getElementById('detail-extra-amount').textContent = `S/ ${Number(cost.extraAmount).toFixed(2)}`;
+      } else {
+        extraRow.classList.add('hidden');
+      }
+      document.getElementById('detail-total-input').value = Number(cost.total).toFixed(2);
 
       const isMonthly = r.plan === 'month';
-      const statusRow = document.getElementById('detail-monthly-status-row');
-      const monthlyBox = document.getElementById('detail-monthly-box');
-      statusRow.classList.toggle('hidden', !isMonthly);
-      monthlyBox.classList.toggle('hidden', !isMonthly);
-
+      document.getElementById('detail-expiry-row').classList.toggle('hidden', !isMonthly);
+      document.getElementById('detail-monthly-status-row').classList.toggle('hidden', !isMonthly);
+      document.getElementById('detail-monthly-box').classList.toggle('hidden', !isMonthly);
       if (isMonthly) {
+        document.getElementById('detail-expiry').textContent = formatDateOnly(r.entryTime + 30 * 86400000);
         const isOutside = !!r.isOutside;
         document.getElementById('detail-monthly-status').textContent = isOutside ? 'Afuera (Stand reservado)' : 'Adentro';
-        document.getElementById('detail-monthly-status').className = isOutside ? 'font-extrabold text-amber-700' : 'font-extrabold text-sky-700';
         const btn = document.getElementById('btn-toggle-monthly');
         btn.textContent = isOutside ? 'Registrar Reingreso' : 'Registrar Salida';
-        btn.className = isOutside
-          ? 'bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold text-[11px] px-3 py-1.5 rounded-lg transition'
-          : 'bg-sky-600 hover:bg-sky-700 active:scale-95 text-white font-bold text-[11px] px-3 py-1.5 rounded-lg transition';
+        btn.className = isOutside ? 'bg-emerald-600 text-white font-bold text-[11px] px-3 py-1.5 rounded-lg' : 'bg-sky-600 text-white font-bold text-[11px] px-3 py-1.5 rounded-lg';
 
         const logs = Array.isArray(r.logs) ? r.logs : [];
-        const logsEl = document.getElementById('detail-monthly-logs');
-        logsEl.innerHTML = logs.length === 0
-          ? `<p class="text-slate-500 italic">Sin salidas o reingresos registrados aún.</p>`
-          : logs.slice(0, 12).map(l => `
-            <div class="flex items-center justify-between bg-white border border-sky-100 rounded-lg px-2 py-1">
-              <span class="font-bold ${l.type === 'Salida' ? 'text-amber-700' : 'text-emerald-700'}">${l.type}</span>
-              <span class="text-slate-600">${formatDateTime(l.time)}</span>
+        document.getElementById('detail-monthly-logs').innerHTML = logs.length === 0
+          ? `<p class="text-slate-500 italic">Sin movimientos registrados aún.</p>`
+          : logs.slice(0, 15).map(l => `
+            <div class="flex items-center justify-between bg-white border border-sky-100 rounded-lg px-2 py-1 gap-2">
+              <div><span class="font-bold ${l.type === 'Salida' ? 'text-amber-700' : 'text-emerald-700'}">${escapeHtml(l.type)}</span> <span class="text-slate-500">${formatDateTime(l.time)}</span></div>
+              ${l.photo ? `<img src="${l.photo}" onclick="viewPhotoLarge('${l.photo}')" class="w-7 h-7 object-cover rounded border border-slate-300 cursor-pointer" />` : ''}
             </div>`).join('');
       }
 
       const photos = r.photos || [null, null, null, null];
       document.getElementById('detail-photos-grid').innerHTML = PHOTO_LABELS.map((label, i) =>
         photos[i]
-          ? `<img src="${photos[i]}" class="w-full aspect-square object-cover rounded-xl border border-slate-300 bg-slate-100" />`
+          ? `<img src="${photos[i]}" onclick="viewPhotoLarge('${photos[i]}')" class="w-full aspect-square object-cover rounded-xl border border-slate-300 cursor-pointer" />`
           : `<div class="w-full aspect-square rounded-xl border border-slate-200 bg-slate-50 flex items-center justify-center text-[9px] text-slate-400">${label}</div>`
       ).join('');
 
@@ -1072,15 +1411,21 @@
     }
 
     function toggleMonthlyPresence() {
+      openLiveCamera(0, 'monthly');
+    }
+
+    function commitMonthlyPresence(photo) {
       const r = state.stands[activeStandId];
       if (!r || r.plan !== 'month') return;
       if (!Array.isArray(r.logs)) r.logs = [];
       r.isOutside = !r.isOutside;
       const type = r.isOutside ? 'Salida' : 'Reingreso';
-      r.logs.unshift({ type, time: Date.now(), user: currentUser ? currentUser.username : 'Sistema' });
+      r.logs.unshift({ type, time: Date.now(), user: currentUser ? currentUser.username : 'Sistema', photo: photo || null });
+      // Mantiene máximo 30 movimientos por vehículo mensual para ahorrar espacio en Firestore
+      if (r.logs.length > 30) r.logs = r.logs.slice(0, 30);
       saveState();
+      if (window.cloudSync) window.cloudSync.saveStand(activeStandId, r);
       renderMap();
-      renderSearchResults();
       openDetailModal(activeStandId);
       showToast(`${type} registrada para ${r.plate}`);
     }
@@ -1091,172 +1436,328 @@
       if (!rental) return;
       const exitTime = Date.now();
       const cost = calculateCost(rental, exitTime);
+      const manualVal = Number(document.getElementById('detail-total-input').value);
+      const finalTotal = (!isNaN(manualVal) && manualVal >= 0) ? manualVal : cost.total;
 
       const record = {
         id: 'REC-' + exitTime,
-        standId,
-        plate: rental.plate,
-        name: rental.name || 'Cliente',
-        phone: rental.phone || '',
-        vehicle: rental.vehicle,
-        entryTime: rental.entryTime,
-        exitTime,
-        days: cost.days,
-        total: cost.total,
+        standId, plate: rental.plate, name: rental.name || 'Cliente',
+        phone: rental.phone || '', vehicle: rental.vehicle,
+        entryTime: rental.entryTime, exitTime, days: cost.days, total: finalTotal,
         chargedBy: currentUser ? currentUser.username : 'Sistema'
       };
-
       state.history.unshift(record);
       delete state.stands[standId];
       saveState();
+      if (window.cloudSync) {
+        window.cloudSync.saveHistoryItem(record);
+        window.cloudSync.deleteStand(standId);
+      }
       closeModal('modal-detail');
       renderMap();
       renderSearchResults();
       generateReceiptImage(record);
-      showToast(`Cobrado S/ ${cost.total.toFixed(2)} — Stand ${standId} libre`);
+      showToast(`Cobrado S/ ${finalTotal.toFixed(2)} — Stand ${standId} libre`);
+    }
+
+    function setReceiptPreviewBlob(blob) {
+      if (lastReceiptObjectUrl) {
+        URL.revokeObjectURL(lastReceiptObjectUrl);
+        lastReceiptObjectUrl = null;
+      }
+      lastReceiptBlob = blob;
+      lastReceiptObjectUrl = URL.createObjectURL(blob);
+      document.getElementById('receipt-preview').src = lastReceiptObjectUrl;
+      document.getElementById('modal-receipt').classList.remove('hidden');
+    }
+
+    function drawSanLuisLogoOnCanvas(ctx, centerX, topY, scale = 0.42) {
+      ctx.save();
+      ctx.translate(centerX - (200 * scale), topY);
+      ctx.scale(scale, scale);
+
+      ctx.fillStyle = '#ff1111';
+      ctx.strokeStyle = '#c80000';
+      ctx.lineWidth = 2;
+      [[200, 28], [176, 52], [224, 52], [200, 76]].forEach(([cx, cy]) => {
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(Math.PI / 4);
+        ctx.beginPath();
+        ctx.roundRect(-14, -14, 28, 28, 3);
+        ctx.fill();
+        ctx.stroke();
+        ctx.restore();
+      });
+
+      ctx.fillStyle = '#000000';
+      ctx.font = '900 66px Inter, Arial, sans-serif';
+      ctx.textAlign = 'right';
+      ctx.fillText('SAN', 194, 154);
+
+      ctx.fillStyle = '#9ca3af';
+      ctx.beginPath(); ctx.roundRect(204, 102, 166, 62, 12); ctx.fill();
+      ctx.fillStyle = '#ff1111';
+      ctx.beginPath(); ctx.roundRect(202, 98, 166, 62, 12); ctx.fill();
+
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '700 58px Inter, Arial, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('LUIS', 285, 150);
+
+      ctx.strokeStyle = '#111111';
+      ctx.lineWidth = 3.5;
+      ctx.beginPath(); ctx.moveTo(28, 174); ctx.lineTo(372, 174); ctx.stroke();
+
+      ctx.fillStyle = '#000000';
+      ctx.font = '900 24px Georgia, serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('COCHERA', 200, 204);
+      ctx.restore();
     }
 
     function generateReceiptImage(rec) {
-      lastReceiptRecord = rec;
+      document.getElementById('receipt-modal-title').textContent = 'Ticket de Estacionamiento';
       const canvas = document.getElementById('receipt-canvas');
       const ctx = canvas.getContext('2d');
-      canvas.width = 380;
-      canvas.height = 510;
+      canvas.width = 380; canvas.height = 540;
 
-      ctx.fillStyle = '#ffffff';
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, 380, 540);
+      ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 2; ctx.strokeRect(10, 10, 360, 520);
 
-      ctx.strokeStyle = '#cbd5e1';
-      ctx.lineWidth = 2;
-      ctx.strokeRect(10, 10, canvas.width - 20, canvas.height - 20);
+      drawSanLuisLogoOnCanvas(ctx, 190, 18, 0.42);
+      ctx.fillStyle = '#64748b'; ctx.font = 'bold 11px Inter, Arial, sans-serif'; ctx.textAlign = 'center';
+      ctx.fillText('TICKET DE ESTACIONAMIENTO', 190, 126);
 
-      ctx.fillStyle = '#0284c7';
-      ctx.beginPath();
-      ctx.roundRect(canvas.width / 2 - 28, 28, 56, 56, 14);
-      ctx.fill();
+      ctx.setLineDash([5, 4]); ctx.strokeStyle = '#94a3b8';
+      ctx.beginPath(); ctx.moveTo(28, 140); ctx.lineTo(352, 140); ctx.stroke(); ctx.setLineDash([]);
 
-      ctx.fillStyle = '#ffffff';
-      ctx.font = 'bold 34px Inter, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText('P', canvas.width / 2, 68);
+      ctx.fillStyle = '#f1f5f9'; ctx.beginPath(); ctx.roundRect(28, 152, 324, 48, 10); ctx.fill();
+      ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 1; ctx.stroke();
+      ctx.fillStyle = '#475569'; ctx.font = 'bold 12px Inter, Arial, sans-serif'; ctx.textAlign = 'left';
+      ctx.fillText('PLACA:', 42, 181);
+      ctx.fillStyle = '#0f172a'; ctx.font = 'bold 25px Inter, Arial, sans-serif'; ctx.textAlign = 'right';
+      ctx.fillText(String(rec.plate || '-'), 338, 185);
 
-      ctx.fillStyle = '#0f172a';
-      ctx.font = 'bold 21px Inter, sans-serif';
-      ctx.fillText('COCHERA SAN LUIS', canvas.width / 2, 112);
-
-      ctx.fillStyle = '#64748b';
-      ctx.font = '11px Inter, sans-serif';
-      ctx.fillText('TICKET DE ESTACIONAMIENTO', canvas.width / 2, 130);
-
-      ctx.setLineDash([5, 4]);
-      ctx.strokeStyle = '#94a3b8';
-      ctx.beginPath();
-      ctx.moveTo(28, 144);
-      ctx.lineTo(canvas.width - 28, 144);
-      ctx.stroke();
-      ctx.setLineDash([]);
-
-      ctx.fillStyle = '#f1f5f9';
-      ctx.fillRect(40, 156, canvas.width - 80, 44);
-      ctx.fillStyle = '#0f172a';
-      ctx.font = 'bold 28px Inter, sans-serif';
-      ctx.fillText(rec.plate, canvas.width / 2, 188);
-
-      ctx.textAlign = 'left';
-      ctx.font = '13px Inter, sans-serif';
       const rows = [
-        ['Stand:', rec.standId],
-        ['Cliente:', rec.name],
-        ['Vehículo:', rec.vehicle],
+        ['Stand:', rec.standId || '-'],
+        ['Cliente:', rec.name || 'Cliente'],
+        ['Vehículo:', rec.vehicle || '-'],
         ['Ingreso:', formatDateTime(rec.entryTime)],
         ['Salida:', formatDateTime(rec.exitTime)],
         ['Estadía:', `${rec.days} día(s)`],
-        ['Atendió:', rec.chargedBy]
+        ['Atendió:', rec.chargedBy || 'Sistema']
       ];
-      let y = 228;
+      let y = 232;
       rows.forEach(([k, v]) => {
-        ctx.fillStyle = '#64748b';
-        ctx.fillText(k, 32, y);
-        ctx.fillStyle = '#0f172a';
-        ctx.font = 'bold 13px Inter, sans-serif';
-        ctx.fillText(String(v), 120, y);
-        ctx.font = '13px Inter, sans-serif';
+        ctx.textAlign = 'left'; ctx.fillStyle = '#64748b'; ctx.font = '13px Inter, Arial, sans-serif'; ctx.fillText(k, 30, y);
+        ctx.textAlign = 'right'; ctx.fillStyle = '#0f172a'; ctx.font = 'bold 13px Inter, Arial, sans-serif'; ctx.fillText(String(v).slice(0, 26), 350, y);
         y += 26;
       });
 
-      ctx.setLineDash([5, 4]);
-      ctx.strokeStyle = '#94a3b8';
-      ctx.beginPath();
-      ctx.moveTo(28, 404);
-      ctx.lineTo(canvas.width - 28, 404);
-      ctx.stroke();
-      ctx.setLineDash([]);
+      ctx.setLineDash([5, 4]); ctx.strokeStyle = '#94a3b8';
+      ctx.beginPath(); ctx.moveTo(28, 418); ctx.lineTo(352, 418); ctx.stroke(); ctx.setLineDash([]);
 
-      ctx.fillStyle = '#059669';
-      ctx.beginPath();
-      ctx.roundRect(28, 418, canvas.width - 56, 48, 12);
-      ctx.fill();
-      ctx.fillStyle = '#ffffff';
-      ctx.font = 'bold 22px Inter, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText(`TOTAL: S/ ${Number(rec.total).toFixed(2)}`, canvas.width / 2, 450);
-
-      ctx.fillStyle = '#64748b';
-      ctx.font = '11px Inter, sans-serif';
-      ctx.fillText('¡Gracias por su preferencia!', canvas.width / 2, 486);
+      ctx.fillStyle = '#059669'; ctx.beginPath(); ctx.roundRect(28, 434, 324, 48, 12); ctx.fill();
+      ctx.fillStyle = '#ffffff'; ctx.font = 'bold 22px Inter, Arial, sans-serif'; ctx.textAlign = 'center';
+      ctx.fillText(`TOTAL: S/ ${Number(rec.total || 0).toFixed(2)}`, 190, 466);
+      ctx.fillStyle = '#64748b'; ctx.font = '11px Inter, Arial, sans-serif';
+      ctx.fillText('¡Gracias por su preferencia!', 190, 506);
 
       lastReceiptName = `ticket_cochera_san_luis_${rec.plate}.png`;
+      lastReceiptPhone = rec.phone || '';
+      lastReceiptText = `*COCHERA SAN LUIS*\nTicket: ${rec.plate}\nStand: ${rec.standId}\nTotal: S/ ${Number(rec.total).toFixed(2)}`;
       canvas.toBlob(blob => {
-        lastReceiptBlob = blob;
-        const url = URL.createObjectURL(blob);
-        document.getElementById('receipt-preview').src = url;
-        document.getElementById('modal-receipt').classList.remove('hidden');
+        if (blob) setReceiptPreviewBlob(blob);
+      }, 'image/png');
+    }
+
+    function openExpenseReceiptById(id) {
+      const exp = (state.expenses || []).find(e => e.id === id);
+      if (exp) generateExpenseReceiptImage(exp, 'COMPROBANTE DE EGRESO');
+    }
+
+    function openLiquidationReceiptById(id) {
+      const liq = (state.liquidations || []).find(l => l.id === id);
+      if (!liq) return;
+      generateExpenseReceiptImage({
+        id: liq.id,
+        time: liq.time,
+        person: liq.person,
+        desc: `Liquidación ${liq.period}${liq.note ? ' - ' + liq.note : ''}`,
+        amount: liq.amount,
+        user: liq.user
+      }, 'COMPROBANTE DE LIQUIDACIÓN');
+    }
+
+    function generateExpenseReceiptImage(exp, title = 'COMPROBANTE DE EGRESO') {
+      document.getElementById('receipt-modal-title').textContent = title;
+      const canvas = document.getElementById('receipt-canvas');
+      const ctx = canvas.getContext('2d');
+      canvas.width = 380; canvas.height = 460;
+
+      ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, 380, 460);
+      ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 2; ctx.strokeRect(10, 10, 360, 440);
+
+      drawSanLuisLogoOnCanvas(ctx, 190, 18, 0.40);
+      ctx.fillStyle = '#be123c'; ctx.font = 'bold 12px Inter, Arial, sans-serif'; ctx.textAlign = 'center';
+      ctx.fillText(title, 190, 122);
+
+      const rows = [
+        ['Fecha:', formatDateTime(exp.time)],
+        ['Entregado a:', exp.person || '-'],
+        ['Concepto:', exp.desc || '-'],
+        ['Registró:', exp.user || 'Sistema']
+      ];
+      let y = 175;
+      rows.forEach(([k, v]) => {
+        ctx.textAlign = 'left'; ctx.fillStyle = '#64748b'; ctx.font = '13px Inter, Arial, sans-serif'; ctx.fillText(k, 30, y);
+        ctx.textAlign = 'right'; ctx.fillStyle = '#0f172a'; ctx.font = 'bold 13px Inter, Arial, sans-serif'; ctx.fillText(String(v).slice(0, 26), 350, y);
+        y += 32;
+      });
+
+      ctx.fillStyle = title.includes('LIQUID') ? '#0f172a' : '#e11d48';
+      ctx.beginPath(); ctx.roundRect(28, 330, 324, 52, 12); ctx.fill();
+      ctx.fillStyle = '#ffffff'; ctx.font = 'bold 22px Inter, Arial, sans-serif'; ctx.textAlign = 'center';
+      ctx.fillText(`MONTO: S/ ${Number(exp.amount || 0).toFixed(2)}`, 190, 364);
+
+      lastReceiptName = `comprobante_${exp.id || Date.now()}.png`;
+      lastReceiptPhone = '';
+      lastReceiptText = `*COCHERA SAN LUIS*\n${title}\nA: ${exp.person}\nConcepto: ${exp.desc}\nMonto: S/ ${Number(exp.amount).toFixed(2)}`;
+      canvas.toBlob(blob => {
+        if (blob) setReceiptPreviewBlob(blob);
       }, 'image/png');
     }
 
     async function shareReceiptWhatsApp() {
-      if (!lastReceiptBlob || !lastReceiptRecord) return;
-      const rec = lastReceiptRecord;
+      if (!lastReceiptBlob) return;
       const file = new File([lastReceiptBlob], lastReceiptName, { type: 'image/png' });
-      const msg = `*COCHERA SAN LUIS*\nTicket: ${rec.plate}\nStand: ${rec.standId}\nIngreso: ${formatDateTime(rec.entryTime)}\nSalida: ${formatDateTime(rec.exitTime)}\nTotal: S/ ${Number(rec.total).toFixed(2)}`;
-
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
-        try {
-          await navigator.share({ files: [file], title: 'Ticket Cochera San Luis', text: msg });
-          return;
-        } catch (e) {}
+        try { await navigator.share({ files: [file], title: 'Cochera San Luis', text: lastReceiptText }); return; } catch (e) {}
       }
-
       downloadReceiptImage();
-      const cleanPhone = String(rec.phone || '').replace(/\D/g, '');
+      const cleanPhone = String(lastReceiptPhone || '').replace(/\D/g, '');
       const waPhone = cleanPhone.length === 9 ? '51' + cleanPhone : cleanPhone;
-      const waUrl = waPhone
-        ? `https://wa.me/${waPhone}?text=${encodeURIComponent(msg)}`
-        : `https://wa.me/?text=${encodeURIComponent(msg)}`;
-      window.open(waUrl, '_blank');
+      window.open(waPhone ? `https://wa.me/${waPhone}?text=${encodeURIComponent(lastReceiptText)}` : `https://wa.me/?text=${encodeURIComponent(lastReceiptText)}`, '_blank');
     }
 
     async function shareReceiptImage() {
       if (!lastReceiptBlob) return;
       const file = new File([lastReceiptBlob], lastReceiptName, { type: 'image/png' });
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
-        try {
-          await navigator.share({ files: [file], title: 'Comprobante Cochera San Luis' });
-          return;
-        } catch (e) {}
+        try { await navigator.share({ files: [file], title: 'Cochera San Luis' }); return; } catch (e) {}
       }
       downloadReceiptImage();
     }
 
     function downloadReceiptImage() {
       if (!lastReceiptBlob) return;
+      const url = URL.createObjectURL(lastReceiptBlob);
       const a = document.createElement('a');
-      a.href = URL.createObjectURL(lastReceiptBlob);
+      a.href = url;
       a.download = lastReceiptName;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
       showToast('Imagen descargada');
+    }
+
+    function getUniqueExpenseNames() {
+      const set = new Set();
+      (state.expenses || []).forEach(e => { if (e.person) set.add(e.person.trim()); });
+      (state.liquidations || []).forEach(l => { if (l.person) set.add(l.person.trim()); });
+      return Array.from(set).sort();
+    }
+
+    function renderNameSuggestions(inputId, dropdownId) {
+      const val = document.getElementById(inputId).value.trim().toLowerCase();
+      const dd = document.getElementById(dropdownId);
+      if (!val) { dd.classList.add('hidden'); dd.innerHTML = ''; return; }
+      const matches = getUniqueExpenseNames().filter(n => n.toLowerCase().includes(val));
+      if (matches.length === 0) { dd.classList.add('hidden'); dd.innerHTML = ''; return; }
+      dd.innerHTML = matches.map(n => `
+        <button type="button" onmousedown="document.getElementById('${inputId}').value='${escapeHtml(n).replace(/'/g, "\\'")}';document.getElementById('${dropdownId}').classList.add('hidden');"
+          class="w-full text-left px-3 py-2 text-xs hover:bg-slate-700 border-b border-slate-800 last:border-0">${escapeHtml(n)}</button>
+      `).join('');
+      dd.classList.remove('hidden');
+    }
+
+    function openExpenseModal() {
+      document.getElementById('expense-person').value = '';
+      document.getElementById('expense-desc').value = '';
+      document.getElementById('expense-amount').value = '';
+      document.getElementById('modal-expense').classList.remove('hidden');
+    }
+
+    function openLiquidationModal() {
+      const from = document.getElementById('filter-date-from').value;
+      const to = document.getElementById('filter-date-to').value;
+      const label = from && to ? `${from} a ${to}` : (from || getTodayISO().slice(0, 7));
+      const { neto } = getHistoryTotals();
+      document.getElementById('liq-period-label').textContent = label;
+      document.getElementById('liq-person').value = '';
+      document.getElementById('liq-amount').value = Math.max(0, neto).toFixed(2);
+      document.getElementById('liq-note').value = '';
+      document.getElementById('modal-liquidation').classList.remove('hidden');
+    }
+
+    function showConfirmModal(title, msg, onConfirm) {
+      document.getElementById('confirm-title').textContent = title;
+      document.getElementById('confirm-msg').textContent = msg;
+      const btn = document.getElementById('confirm-ok-btn');
+      btn.onclick = () => { closeModal('modal-confirm'); onConfirm(); };
+      document.getElementById('modal-confirm').classList.remove('hidden');
+    }
+
+    function confirmDeleteExpense(id) {
+      const exp = state.expenses.find(e => e.id === id);
+      if (!exp) return;
+      showConfirmModal('¿Eliminar egreso?', `Se eliminará "${exp.desc}" por S/ ${Number(exp.amount).toFixed(2)}.`, () => {
+        state.expenses = state.expenses.filter(e => e.id !== id);
+        saveState();
+        if (window.cloudSync) window.cloudSync.deleteExpense(id);
+        renderHistory();
+        showToast('Egreso eliminado');
+      });
+    }
+
+    function confirmDeleteLiquidation(id) {
+      const liq = state.liquidations.find(l => l.id === id);
+      if (!liq) return;
+      showConfirmModal('¿Estás seguro de eliminar liquidación?', `Se revertirá la entrega de S/ ${Number(liq.amount).toFixed(2)} a ${liq.person} (${liq.period}).`, () => {
+        state.liquidations = state.liquidations.filter(l => l.id !== id);
+        if (liq.expenseId) state.expenses = state.expenses.filter(e => e.id !== liq.expenseId);
+        saveState();
+        if (window.cloudSync) {
+          window.cloudSync.deleteLiquidation(id);
+          if (liq.expenseId) window.cloudSync.deleteExpense(liq.expenseId);
+        }
+        renderHistory();
+        showToast('Liquidación eliminada');
+      });
+    }
+
+    function switchHistorySubtab(sub) {
+      currentHistorySubtab = sub;
+      ['ingresos', 'egresos', 'liquidaciones'].forEach(s => {
+        const btn = document.getElementById('subtab-' + s);
+        const active = s === sub;
+        btn.className = active ? 'py-1.5 text-xs font-bold rounded-lg bg-white text-sky-700 shadow-sm' : 'py-1.5 text-xs font-semibold rounded-lg text-slate-600';
+      });
+      document.getElementById('history-list').classList.toggle('hidden', sub !== 'ingresos');
+      document.getElementById('expenses-list').classList.toggle('hidden', sub !== 'egresos');
+      document.getElementById('liquidations-list').classList.toggle('hidden', sub !== 'liquidaciones');
+    }
+
+    function populateUserFilter() {
+      const sel = document.getElementById('filter-user');
+      if (!sel) return;
+      const current = sel.value;
+      const users = new Set();
+      (state.users || []).forEach(u => users.add(u.username));
+      (state.history || []).forEach(h => { if (h.chargedBy) users.add(h.chargedBy); });
+      (state.expenses || []).forEach(e => { if (e.user) users.add(e.user); });
+      sel.innerHTML = `<option value="">Todos</option>` + Array.from(users).map(u => `<option value="${escapeHtml(u)}">${escapeHtml(u)}</option>`).join('');
+      sel.value = current;
     }
 
     function setHistoryToday() {
@@ -1269,63 +1770,110 @@
     function clearHistoryFilter() {
       document.getElementById('filter-date-from').value = '';
       document.getElementById('filter-date-to').value = '';
+      document.getElementById('filter-user').value = '';
       renderHistory();
     }
 
     function getFilteredHistory() {
       const from = document.getElementById('filter-date-from').value;
       const to = document.getElementById('filter-date-to').value;
+      const user = document.getElementById('filter-user').value;
       return state.history.filter(item => {
-        const day = new Date(item.exitTime).toISOString().slice(0, 10);
-        if (from && !to) return day === from;
+        const day = getLocalISODate(item.exitTime);
+        if (from && !to && day !== from) return false;
         if (from && day < from) return false;
         if (to && day > to) return false;
+        if (user && String(item.chargedBy || '').toLowerCase() !== user.toLowerCase()) return false;
         return true;
       });
     }
 
+    function getFilteredExpenses() {
+      const from = document.getElementById('filter-date-from').value;
+      const to = document.getElementById('filter-date-to').value;
+      const user = document.getElementById('filter-user').value;
+      return (state.expenses || []).filter(item => {
+        const day = getLocalISODate(item.time);
+        if (from && !to && day !== from) return false;
+        if (from && day < from) return false;
+        if (to && day > to) return false;
+        if (user && String(item.user || '').toLowerCase() !== user.toLowerCase()) return false;
+        return true;
+      });
+    }
+
+    function getHistoryTotals() {
+      const ing = getFilteredHistory().reduce((a, i) => a + Number(i.total || 0), 0);
+      const egr = getFilteredExpenses().reduce((a, e) => a + Number(e.amount || 0), 0);
+      return { ing, egr, neto: ing - egr };
+    }
+
     function renderHistory() {
+      populateUserFilter();
       const items = getFilteredHistory();
-      const total = items.reduce((acc, i) => acc + Number(i.total || 0), 0);
-      document.getElementById('history-count').textContent = `${items.length} registro(s)`;
-      document.getElementById('history-total').textContent = `S/ ${total.toFixed(2)}`;
+      const exps = getFilteredExpenses();
+      const { ing, egr, neto } = getHistoryTotals();
 
-      const list = document.getElementById('history-list');
-      if (items.length === 0) {
-        list.innerHTML = `<div class="glass-card rounded-2xl p-6 text-center text-xs text-slate-500">No hay cobros para este filtro.</div>`;
-        return;
-      }
+      document.getElementById('history-ingresos').textContent = `S/ ${ing.toFixed(2)}`;
+      document.getElementById('history-egresos').textContent = `S/ ${egr.toFixed(2)}`;
+      document.getElementById('history-neto').textContent = `S/ ${neto.toFixed(2)}`;
+      document.getElementById('history-count').textContent = `${items.length} ingreso(s) • ${exps.length} egreso(s)`;
 
-      list.innerHTML = items.map(item => `
-        <div class="glass-card rounded-2xl p-3 flex items-center justify-between gap-2">
-          <div>
-            <p class="text-sm font-extrabold text-slate-900">${item.plate} <span class="text-xs font-bold text-sky-700">• ${item.standId}</span></p>
-            <p class="text-xs text-slate-700">${item.name} (${item.vehicle})</p>
-            <p class="text-[11px] text-slate-500 mt-0.5">${formatDateTime(item.entryTime)} → ${formatDateTime(item.exitTime)}${item.chargedBy ? ' • ' + item.chargedBy : ''}</p>
-          </div>
-          <p class="text-sm font-extrabold text-emerald-700 shrink-0">S/ ${Number(item.total).toFixed(2)}</p>
-        </div>
-      `).join('');
+      document.getElementById('history-list').innerHTML = items.length === 0
+        ? `<div class="glass-card rounded-2xl p-6 text-center text-xs text-slate-500">No hay cobros para este filtro.</div>`
+        : items.map(item => `
+          <div class="glass-card rounded-2xl p-3 flex items-center justify-between gap-2">
+            <div>
+              <p class="text-sm font-extrabold text-slate-900">${escapeHtml(item.plate)} <span class="text-xs font-bold text-sky-700">• ${escapeHtml(item.standId)}</span></p>
+              <p class="text-xs text-slate-700">${escapeHtml(item.name)} (${escapeHtml(item.vehicle)})</p>
+              <p class="text-[11px] text-slate-500 mt-0.5">${formatDateTime(item.entryTime)} → ${formatDateTime(item.exitTime)}${item.chargedBy ? ' • ' + escapeHtml(item.chargedBy) : ''}</p>
+            </div>
+            <p class="text-sm font-extrabold text-emerald-700 shrink-0">S/ ${Number(item.total).toFixed(2)}</p>
+          </div>`).join('');
+
+      document.getElementById('expenses-list').innerHTML = exps.length === 0
+        ? `<div class="glass-card rounded-2xl p-6 text-center text-xs text-slate-500">No hay egresos para este filtro.</div>`
+        : exps.map(e => `
+          <div class="glass-card rounded-2xl p-3 flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <p class="text-xs font-extrabold text-slate-900 truncate">${escapeHtml(e.person || 'Sin nombre')} <span class="font-semibold text-slate-500">• ${escapeHtml(e.desc)}</span></p>
+              <p class="text-[11px] text-slate-500">${formatDateTime(e.time)} • ${escapeHtml(e.user || 'Sistema')}</p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <span class="text-sm font-extrabold text-rose-700">-S/ ${Number(e.amount).toFixed(2)}</span>
+              <button onclick="openExpenseReceiptById('${escapeHtml(e.id)}')" class="bg-sky-100 text-sky-800 text-[10px] font-bold px-2 py-1 rounded-lg">Recibo</button>
+              <button onclick="confirmDeleteExpense('${escapeHtml(e.id)}')" class="bg-rose-50 text-rose-600 text-[10px] font-bold px-2 py-1 rounded-lg border border-rose-200">✕</button>
+            </div>
+          </div>`).join('');
+
+      const liqs = state.liquidations || [];
+      document.getElementById('liquidations-list').innerHTML = liqs.length === 0
+        ? `<div class="glass-card rounded-2xl p-6 text-center text-xs text-slate-500">Aún no hay meses liquidados.</div>`
+        : liqs.map(l => `
+          <div class="glass-card rounded-2xl p-3 flex items-center justify-between gap-2 border-emerald-200 bg-emerald-50/40">
+            <div class="min-w-0">
+              <p class="text-xs font-extrabold text-emerald-800">Mes Liquidado • ${escapeHtml(l.period)}</p>
+              <p class="text-xs text-slate-800 font-semibold">Entregado a: ${escapeHtml(l.person)}</p>
+              <p class="text-[11px] text-slate-500">${formatDateTime(l.time)}${l.note ? ' • ' + escapeHtml(l.note) : ''}</p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <span class="text-sm font-extrabold text-slate-900">S/ ${Number(l.amount).toFixed(2)}</span>
+              <button onclick="openLiquidationReceiptById('${escapeHtml(l.id)}')" class="bg-sky-100 text-sky-800 text-[10px] font-bold px-2 py-1 rounded-lg">Recibo</button>
+              <button onclick="confirmDeleteLiquidation('${escapeHtml(l.id)}')" class="bg-rose-50 text-rose-600 text-[10px] font-bold px-2 py-1 rounded-lg border border-rose-200">✕</button>
+            </div>
+          </div>`).join('');
     }
 
     function exportHistoryCSV() {
       const items = getFilteredHistory();
-      if (items.length === 0) {
-        showToast('No hay registros para exportar');
-        return;
-      }
+      if (items.length === 0) { showToast('No hay registros para exportar'); return; }
       const rows = [['Fecha Salida', 'Stand', 'Placa', 'Cliente', 'Telefono', 'Vehiculo', 'Dias', 'Total S/', 'Atendio']];
-      items.forEach(i => {
-        rows.push([formatDateTime(i.exitTime), i.standId, i.plate, i.name, i.phone, i.vehicle, i.days, Number(i.total).toFixed(2), i.chargedBy || '']);
-      });
+      items.forEach(i => rows.push([formatDateTime(i.exitTime), i.standId, i.plate, i.name, i.phone, i.vehicle, i.days, Number(i.total).toFixed(2), i.chargedBy || '']));
       const csv = '\uFEFF' + rows.map(r => r.map(v => `"${String(v).replace(/"/g, '""')}"`).join(',')).join('\n');
-      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
       const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
+      a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8;' }));
       a.download = `cochera_san_luis_${getTodayISO()}.csv`;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
       showToast('CSV exportado');
     }
 
@@ -1358,35 +1906,24 @@
       state.rates.monthCamioneta = Number(document.getElementById('rate-month-camioneta').value) || 0;
       state.rates.monthAuto = Number(document.getElementById('rate-month-auto').value) || 0;
       saveState();
+      if (window.cloudSync) window.cloudSync.saveConfig(state.rates, state.users);
       showToast('Tarifas guardadas');
     }
 
-    function closeModal(id) {
-      document.getElementById(id).classList.add('hidden');
-    }
-
-    function toggleLoginPass() {
-      const input = document.getElementById('login-pass');
-      input.type = input.type === 'password' ? 'text' : 'password';
-    }
+    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+    function toggleLoginPass() { const i = document.getElementById('login-pass'); i.type = i.type === 'password' ? 'text' : 'password'; }
 
     function applySessionUI() {
       document.getElementById('login-screen').classList.add('hidden');
-      const badge = document.getElementById('active-user-badge');
-      if (badge && currentUser) badge.textContent = currentUser.username;
+      if (currentUser) document.getElementById('active-user-badge').textContent = currentUser.username;
       const isMainAdmin = currentUser && currentUser.username.toLowerCase() === 'admin';
-      const usersCard = document.getElementById('users-management-card');
-      if (usersCard) usersCard.classList.toggle('hidden', !isMainAdmin);
-      const btnOpenUsers = document.getElementById('btn-open-users');
-      if (btnOpenUsers) btnOpenUsers.classList.toggle('hidden', !isMainAdmin);
+      document.getElementById('users-management-card').classList.toggle('hidden', !isMainAdmin);
+      document.getElementById('btn-open-users').classList.toggle('hidden', !isMainAdmin);
       renderUsersList();
     }
 
     function openUsersModal() {
-      if (!currentUser || currentUser.username.toLowerCase() !== 'admin') {
-        showToast('Solo el administrador principal puede gestionar usuarios');
-        return;
-      }
+      if (!currentUser || currentUser.username.toLowerCase() !== 'admin') { showToast('Solo el administrador puede gestionar usuarios'); return; }
       renderUsersList();
       document.getElementById('modal-users').classList.remove('hidden');
     }
@@ -1397,11 +1934,7 @@
         if (saved) {
           const parsed = JSON.parse(saved);
           const found = state.users.find(u => u.username.toLowerCase() === String(parsed.username || '').toLowerCase());
-          if (found) {
-            currentUser = found;
-            applySessionUI();
-            return;
-          }
+          if (found) { currentUser = found; applySessionUI(); return; }
         }
       } catch (e) {}
       document.getElementById('login-screen').classList.remove('hidden');
@@ -1412,19 +1945,11 @@
       const username = document.getElementById('login-user').value.trim().toLowerCase();
       const pass = document.getElementById('login-pass').value.trim();
       const errEl = document.getElementById('login-error');
-
       const found = state.users.find(u => u.username.toLowerCase() === username && String(u.pass) === pass);
-      if (!found) {
-        errEl.textContent = 'Usuario o contraseña incorrectos';
-        errEl.classList.remove('hidden');
-        return;
-      }
-
+      if (!found) { errEl.textContent = 'Usuario o contraseña incorrectos'; errEl.classList.remove('hidden'); return; }
       errEl.classList.add('hidden');
       currentUser = found;
-      try {
-        localStorage.setItem(SESSION_KEY, JSON.stringify({ username: found.username }));
-      } catch (err) {}
+      try { localStorage.setItem(SESSION_KEY, JSON.stringify({ username: found.username })); } catch (err) {}
       applySessionUI();
       showToast(`Bienvenido, ${found.username}`);
     }
@@ -1440,65 +1965,33 @@
       const html = state.users.map((u, idx) => `
         <div class="flex items-center justify-between bg-slate-50 border border-slate-200 rounded-xl px-3 py-2">
           <div>
-            <p class="text-xs font-bold text-slate-900">${u.username}</p>
-            <p class="text-[10px] text-sky-700 font-semibold">${u.role}</p>
+            <p class="text-xs font-bold text-slate-900">${escapeHtml(u.username)}</p>
+            <p class="text-[10px] text-sky-700 font-semibold">${escapeHtml(u.role)} <span class="text-slate-500 font-normal">• Clave:</span> <span class="font-mono font-bold text-slate-700">${escapeHtml(u.pass)}</span></p>
           </div>
-          ${u.username === 'admin' ? '<span class="text-[10px] text-slate-400 font-semibold">Principal</span>' : `<button onclick="deleteUser(${idx})" class="text-[10px] font-bold text-rose-600 hover:text-rose-700 px-2 py-1 rounded-lg bg-rose-50 border border-rose-200">Eliminar</button>`}
-        </div>
-      `).join('');
-      const list = document.getElementById('users-list');
-      if (list) list.innerHTML = html;
-      const modalList = document.getElementById('modal-users-list');
-      if (modalList) modalList.innerHTML = html;
+          ${u.username === 'admin' ? '<span class="text-[10px] text-slate-400 font-semibold">Principal</span>' : `<button onclick="deleteUser(${idx})" class="text-[10px] font-bold text-rose-600 px-2 py-1 rounded-lg bg-rose-50 border border-rose-200">Eliminar</button>`}
+        </div>`).join('');
+      const l1 = document.getElementById('users-list'); if (l1) l1.innerHTML = html;
+      const l2 = document.getElementById('modal-users-list'); if (l2) l2.innerHTML = html;
     }
 
     function createUser(username, pass, role) {
       username = String(username || '').trim().toLowerCase();
       pass = String(pass || '').trim();
       if (!username || !pass) return false;
-      if (state.users.some(u => u.username.toLowerCase() === username)) {
-        showToast('Ese usuario ya existe');
-        return false;
-      }
+      if (state.users.some(u => u.username.toLowerCase() === username)) { showToast('Ese usuario ya existe'); return false; }
       state.users.push({ username, pass, role });
       saveState();
-      renderUsersList();
-      showToast(`Usuario "${username}" creado`);
+      if (window.cloudSync) window.cloudSync.saveConfig(state.rates, state.users);
+      renderUsersList(); showToast(`Usuario "${username}" creado`);
       return true;
-    }
-
-    function addUser(e) {
-      e.preventDefault();
-      const ok = createUser(
-        document.getElementById('new-user-name').value,
-        document.getElementById('new-user-pass').value,
-        document.getElementById('new-user-role').value
-      );
-      if (ok) {
-        document.getElementById('new-user-name').value = '';
-        document.getElementById('new-user-pass').value = '';
-      }
-    }
-
-    function addUserFromModal(e) {
-      e.preventDefault();
-      const ok = createUser(
-        document.getElementById('modal-new-user-name').value,
-        document.getElementById('modal-new-user-pass').value,
-        document.getElementById('modal-new-user-role').value
-      );
-      if (ok) {
-        document.getElementById('modal-new-user-name').value = '';
-        document.getElementById('modal-new-user-pass').value = '';
-      }
     }
 
     function deleteUser(idx) {
       const removed = state.users[idx].username;
       state.users.splice(idx, 1);
       saveState();
-      renderUsersList();
-      showToast(`Usuario "${removed}" eliminado`);
+      if (window.cloudSync) window.cloudSync.saveConfig(state.rates, state.users);
+      renderUsersList(); showToast(`Usuario "${removed}" eliminado`);
     }
 
     window.addEventListener('DOMContentLoaded', () => {
@@ -1509,33 +2002,80 @@
       checkSession();
 
       document.getElementById('login-form').addEventListener('submit', handleLogin);
-      document.getElementById('add-user-form').addEventListener('submit', addUser);
-      document.getElementById('modal-add-user-form').addEventListener('submit', addUserFromModal);
+      document.getElementById('add-user-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (createUser(document.getElementById('new-user-name').value, document.getElementById('new-user-pass').value, document.getElementById('new-user-role').value)) {
+          document.getElementById('new-user-name').value = ''; document.getElementById('new-user-pass').value = '';
+        }
+      });
+      document.getElementById('modal-add-user-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (createUser(document.getElementById('modal-new-user-name').value, document.getElementById('modal-new-user-pass').value, document.getElementById('modal-new-user-role').value)) {
+          document.getElementById('modal-new-user-name').value = ''; document.getElementById('modal-new-user-pass').value = '';
+        }
+      });
+      document.getElementById('expense-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const exp = {
+          id: 'EXP-' + Date.now(),
+          time: Date.now(),
+          person: document.getElementById('expense-person').value.trim(),
+          desc: document.getElementById('expense-desc').value.trim(),
+          amount: Number(document.getElementById('expense-amount').value) || 0,
+          user: currentUser ? currentUser.username : 'Sistema'
+        };
+        state.expenses.unshift(exp);
+        saveState();
+        if (window.cloudSync) window.cloudSync.saveExpense(exp);
+        closeModal('modal-expense');
+        renderHistory();
+        generateExpenseReceiptImage(exp);
+        showToast('Egreso registrado');
+      });
+      document.getElementById('liquidation-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const now = Date.now();
+        const person = document.getElementById('liq-person').value.trim();
+        const amount = Number(document.getElementById('liq-amount').value) || 0;
+        const note = document.getElementById('liq-note').value.trim();
+        const period = document.getElementById('liq-period-label').textContent;
+        const expId = 'EXP-LIQ-' + now;
+        const exp = { id: expId, time: now, person, desc: `Liquidación ${period}${note ? ' - ' + note : ''}`, amount, user: currentUser ? currentUser.username : 'Sistema' };
+        const liq = { id: 'LIQ-' + now, expenseId: expId, time: now, period, person, amount, note, user: exp.user };
+        state.expenses.unshift(exp);
+        state.liquidations.unshift(liq);
+        saveState();
+        if (window.cloudSync) {
+          window.cloudSync.saveExpense(exp);
+          window.cloudSync.saveLiquidation(liq);
+        }
+        closeModal('modal-liquidation');
+        renderHistory();
+        generateExpenseReceiptImage(exp, 'COMPROBANTE DE LIQUIDACIÓN');
+        showToast('Mes liquidado');
+      });
       document.getElementById('rent-form').addEventListener('submit', (e) => {
         e.preventDefault();
         const plate = document.getElementById('rent-plate').value.trim().toUpperCase();
-        const name = document.getElementById('rent-name').value.trim();
-        const phone = document.getElementById('rent-phone').value.trim();
         const entryTimeVal = document.getElementById('rent-entry-time').value;
         const parsedEntryTime = entryTimeVal ? new Date(entryTimeVal).getTime() : NaN;
         const vehicle = document.getElementById('rent-vehicle').value;
         const plan = document.getElementById('rent-plan').value;
         const customRate = Number(document.getElementById('rent-custom-rate').value) || getRateForVehicle(vehicle, plan);
-
         const prev = state.stands[activeStandId];
-        state.stands[activeStandId] = {
+        const standData = {
           plate,
-          name,
-          phone,
-          vehicle,
-          plan,
-          customRate,
+          name: document.getElementById('rent-name').value.trim(),
+          phone: document.getElementById('rent-phone').value.trim(),
+          vehicle, plan, customRate,
           entryTime: !isNaN(parsedEntryTime) ? parsedEntryTime : (editingMode && prev ? prev.entryTime : Date.now()),
           photos: [...tempPhotos],
           isOutside: editingMode && prev ? !!prev.isOutside : false,
           logs: editingMode && prev && Array.isArray(prev.logs) ? prev.logs : []
         };
+        state.stands[activeStandId] = standData;
         saveState();
+        if (window.cloudSync) window.cloudSync.saveStand(activeStandId, standData);
         closeModal('modal-rent');
         renderMap();
         renderSearchResults();
