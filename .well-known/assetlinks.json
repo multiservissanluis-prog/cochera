@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.cochera_eight.twa",
+        "sha256_cert_fingerprints": ["27:11:E6:76:EC:A2:31:BE:BD:B2:C4:AA:65:DA:6B:8D:55:36:63:37:B0:7C:AF:7F:F6:A0:7C:39:EC:64:83:57"]
+      }
+    }]
